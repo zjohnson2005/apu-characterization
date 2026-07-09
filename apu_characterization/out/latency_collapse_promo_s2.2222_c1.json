@@ -1,0 +1,5228 @@
+{
+  "experiment": "concurrency_sweep",
+  "mode": "levels",
+  "result_validity": "debug_only",
+  "generated_utc": "2026-07-09T15:19:20.090536+00:00",
+  "setup_ref": {
+    "setup_digest": "26ea2d5f0707a651",
+    "task_suite_digest": "a88a9e1058964219",
+    "cpu_model": "Intel(R) Core(TM) Ultra 5 325"
+  },
+  "git": {
+    "commit": "48f20ae2d68d3e114bf49e676403dee1b3ff8ebd",
+    "dirty": "yes",
+    "dirty_paths": [
+      "apu_characterization/METHODOLOGY.md",
+      "apu_characterization/VERIFIABLE_DATA.md",
+      "apu_characterization/experiments/concurrency_sweep.py",
+      "apu_characterization/experiments/real_agent_breakdown.py",
+      "apu_characterization/harness/thread_hooks.py",
+      "apu_characterization/run_sweep_ladder.ps1",
+      "apu_characterization/run_sweep_ladder.sh",
+      "apu_characterization/thread_identity.py",
+      "apu_characterization/tools/sweep_report.py",
+      "apu_characterization/out/_pyspy_live.sh",
+      "apu_characterization/out/_pyspy_record.sh",
+      "apu_characterization/out/_pyspy_record_c300.sh",
+      "apu_characterization/out/_pyspy_root_c300.sh",
+      "apu_characterization/out/_pyspy_root_c300_r10.sh",
+      "apu_characterization/out/_pyspy_root_c300_retry.sh",
+      "apu_characterization/out/_run_c1_stripped_throttle_rapl.sh",
+      "apu_characterization/out/_run_instr_tax_pair.sh",
+      "apu_characterization/out/_tmp_harness_inspect.py",
+      "apu_characterization/out/_tmp_harness_inspect2.py",
+      "apu_characterization/out/_tmp_harness_inspect3.py",
+      "apu_characterization/out/_tmp_harness_inspect4.py",
+      "apu_characterization/out/_tmp_harness_inspect5.py",
+      "apu_characterization/out/_tmp_latency_src.py",
+      "apu_characterization/out/_tmp_speedscope_classify_c300.py",
+      "apu_characterization/out/_tmp_speedscope_inspect.py",
+      "apu_characterization/out/_tmp_status_extract.py",
+      "apu_characterization/out/_tmp_status_inspect.py",
+      "apu_characterization/out/_tmp_status_inspect2.py",
+      "apu_characterization/out/concurrency_sweep.json",
+      "apu_characterization/out/concurrency_sweep.md",
+      "apu_characterization/out/concurrency_sweep_comprehensive_report.md",
+      "apu_characterization/out/concurrency_sweep_mock.checkpoint.json",
+      "apu_characterization/out/concurrency_sweep_mock.json",
+      "apu_characterization/out/concurrency_sweep_mock.md",
+      "apu_characterization/out/concurrency_sweep_mock_c100_full.json",
+      "apu_characterization/out/concurrency_sweep_mock_c100_full.md",
+      "apu_characterization/out/concurrency_sweep_mock_c100_throttle.json",
+      "apu_characterization/out/concurrency_sweep_mock_c100_throttle.md",
+      "apu_characterization/out/concurrency_sweep_mock_c1_anchor.json",
+      "apu_characterization/out/concurrency_sweep_mock_c1_anchor.md",
+      "apu_characterization/out/concurrency_sweep_mock_c1_anchor_stripped.json",
+      "apu_characterization/out/concurrency_sweep_mock_c1_anchor_stripped.md",
+      "apu_characterization/out/concurrency_sweep_mock_report.md",
+      "apu_characterization/out/concurrency_sweep_mock_smoke.json",
+      "apu_characterization/out/concurrency_sweep_mock_smoke.md",
+      "apu_characterization/out/concurrency_sweep_mock_stripped.json",
+      "apu_characterization/out/concurrency_sweep_mock_stripped.md",
+      "apu_characterization/out/concurrency_sweep_report.md",
+      "apu_characterization/out/energy_budget_modeled.md",
+      "apu_characterization/out/figures/",
+      "apu_characterization/out/figures_mock/",
+      "apu_characterization/out/latency_collapse_promo.pid",
+      "apu_characterization/out/latency_collapse_promo.state.json",
+      "apu_characterization/out/latency_collapse_promo_s2.2222_c1.checkpoint.json",
+      "apu_characterization/out/latency_collapse_report.md",
+      "apu_characterization/out/latency_collapse_s0.0111_c1.json",
+      "apu_characterization/out/latency_collapse_s0.0111_c1.md",
+      "apu_characterization/out/latency_collapse_s0.0111_c10.json",
+      "apu_characterization/out/latency_collapse_s0.0111_c10.md",
+      "apu_characterization/out/latency_collapse_s0.0278_c1.json",
+      "apu_characterization/out/latency_collapse_s0.0278_c1.md",
+      "apu_characterization/out/latency_collapse_s0.0278_c10.json",
+      "apu_characterization/out/latency_collapse_s0.0278_c10.md",
+      "apu_characterization/out/latency_collapse_s0.0556_c1.json",
+      "apu_characterization/out/latency_collapse_s0.0556_c1.md",
+      "apu_characterization/out/latency_collapse_s0.0556_c10.json",
+      "apu_characterization/out/latency_collapse_s0.0556_c10.md",
+      "apu_characterization/out/latency_collapse_s0.1389_c1.json",
+      "apu_characterization/out/latency_collapse_s0.1389_c1.md",
+      "apu_characterization/out/latency_collapse_s0.1389_c10.json",
+      "apu_characterization/out/latency_collapse_s0.1389_c10.md",
+      "apu_characterization/out/latency_collapse_s0.5556_c1.json",
+      "apu_characterization/out/latency_collapse_s0.5556_c1.md",
+      "apu_characterization/out/latency_collapse_s0.5556_c10.json",
+      "apu_characterization/out/latency_collapse_s0.5556_c10.md",
+      "apu_characterization/out/latency_collapse_s2.2222_c1.json",
+      "apu_characterization/out/latency_collapse_s2.2222_c1.md",
+      "apu_characterization/out/latency_collapse_s2.2222_c10.json",
+      "apu_characterization/out/latency_collapse_s2.2222_c10.md",
+      "apu_characterization/out/mock_sweep.pid",
+      "apu_characterization/out/mock_sweep.state.json",
+      "apu_characterization/out/pyspy_mock_c100.json",
+      "apu_characterization/out/pyspy_mock_c100.md",
+      "apu_characterization/out/pyspy_mock_c100.speedscope.json",
+      "apu_characterization/out/pyspy_mock_c100_full.json",
+      "apu_characterization/out/pyspy_mock_c100_full.md",
+      "apu_characterization/out/pyspy_mock_c100_full.speedscope.json",
+      "apu_characterization/out/pyspy_mock_c100_stripped.json",
+      "apu_characterization/out/pyspy_mock_c100_stripped.md",
+      "apu_characterization/out/pyspy_mock_c100_stripped.speedscope.json",
+      "apu_characterization/out/pyspy_mock_c300.speedscope.json",
+      "apu_characterization/out/pyspy_mock_c300_buckets.md",
+      "apu_characterization/out/pyspy_mock_c300_dump.txt",
+      "apu_characterization/out/pyspy_mock_c300_top.txt",
+      "apu_characterization/out/pyspy_mock_live_dump.txt",
+      "apu_characterization/out/pyspy_mock_live_top.txt",
+      "apu_characterization/out/sweep.pid",
+      "apu_characterization/out/sweep.state.json",
+      "apu_characterization/out/turn_path_structure.md",
+      "apu_characterization/run_latency_collapse.sh",
+      "apu_characterization/run_latency_collapse_promote.sh",
+      "apu_characterization/run_sweep_mock_saturation.ps1",
+      "apu_characterization/run_sweep_mock_saturation.sh",
+      "apu_characterization/tools/_tmp_ckpt_inspect.py",
+      "apu_characterization/tools/latency_collapse_report.py",
+      "apu_characterization/tools/sweep_comprehensive_report.py"
+    ]
+  },
+  "env": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "cpu_model": "unknown",
+    "blas_pin": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    },
+    "cores_logical": 8,
+    "cores_physical": 8,
+    "ram_gb": 7.56
+  },
+  "config": {
+    "profile": "mixed",
+    "payload_profile": "locality_ablation",
+    "search_locality": "remote",
+    "retrieve_locality": "local",
+    "levels": [
+      1
+    ],
+    "levels_run": [
+      1
+    ],
+    "sessions": "per level (sessions = workers = c)",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "backend": "scripted",
+    "llm_scale": 2.2222,
+    "stem": "latency_collapse_promo_s2.2222_c1",
+    "model": "scripted (synthetic LLM, debug only)",
+    "instr_version": 3,
+    "instr_mode": "throttle",
+    "task_sampling": "with replacement from the 14-task main pool (mixed suite minus AH-01, MX-01), rng random.Random(f'sweep-{c}-{s}')",
+    "anchor": {
+      "path": "apu_characterization/out/replication_remote_search_v3.json",
+      "source": "v3.1 replication (ingested anchor)",
+      "ingested": false
+    },
+    "baseline_note": "c=1 anchor omitted (scripted mock-saturation arm)",
+    "comparison_type": "c_ladder_sweep",
+    "arm": "mock_cpu_saturation"
+  },
+  "anchor": null,
+  "by_level": {
+    "1": {
+      "level": 1,
+      "workers": 1,
+      "sessions_per_batch": 1,
+      "n_seeds": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "batch_host_cpu_ms": {
+        "median": 95.979612,
+        "q1": 22.261875,
+        "q3": 114.274371,
+        "iqr": 92.012496,
+        "n": 5.0,
+        "min": 18.655116,
+        "max": 973.015238
+      },
+      "batch_wall_s": {
+        "median": 36.617840305000016,
+        "q1": 9.55344691700003,
+        "q3": 45.888438479,
+        "iqr": 36.33499156199997,
+        "n": 5.0,
+        "min": 5.60576131199997,
+        "max": 55.43173686
+      },
+      "host_cpu_ms_per_session": {
+        "median": 95.979612,
+        "q1": 22.261875,
+        "q3": 114.274371,
+        "iqr": 92.012496,
+        "n": 5.0,
+        "min": 18.655116,
+        "max": 973.015238
+      },
+      "throughput_sessions_per_min": {
+        "median": 1.6385455695978677,
+        "q1": 1.3075188868642347,
+        "q3": 6.280455684872447,
+        "iqr": 4.972936798008212,
+        "n": 5.0,
+        "min": 1.0824124120724872,
+        "max": 10.70327412470471
+      },
+      "orch_dispatch_us_per_decision": {
+        "median": 1974.0681,
+        "q1": 1119.326,
+        "q3": 2065.345875,
+        "iqr": 946.019875,
+        "n": 5.0,
+        "min": 1112.64,
+        "max": 2191.137714285714
+      },
+      "gc_ms_per_session": {
+        "median": 0.005738,
+        "q1": 0.0,
+        "q3": 0.006957,
+        "iqr": 0.006957,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.009594
+      },
+      "residual_provenance_ms_per_session": {
+        "median": 4e-06,
+        "q1": 4e-06,
+        "q3": 4e-06,
+        "iqr": 0.0,
+        "n": 5.0,
+        "min": 3e-06,
+        "max": 3.540453
+      },
+      "turn_transition_p50_ms": {
+        "median": 4.456282,
+        "q1": 4.326156,
+        "q3": 4.546453,
+        "iqr": 0.22029699999999952,
+        "n": 5.0,
+        "min": 3.954219,
+        "max": 4.654932
+      },
+      "turn_transition_p99_ms": {
+        "median": 5.3205484,
+        "q1": 4.654932,
+        "q3": 6.393277029999999,
+        "iqr": 1.7383450299999996,
+        "n": 5.0,
+        "min": 4.546453,
+        "max": 6.62537548
+      },
+      "cpu_pct_median": {
+        "median": 0.1,
+        "q1": 0.0,
+        "q3": 0.1,
+        "iqr": 0.1,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.4
+      },
+      "cpu_pct_max": {
+        "median": 4.8,
+        "q1": 4.6,
+        "q3": 8.0,
+        "iqr": 3.4000000000000004,
+        "n": 5.0,
+        "min": 4.0,
+        "max": 9.1
+      },
+      "ctx_switches": {
+        "median": 1810.0,
+        "q1": 710.0,
+        "q3": 43987.0,
+        "iqr": 43277.0,
+        "n": 5.0,
+        "min": 451,
+        "max": 226067
+      },
+      "category_cpu_ms": {
+        "FRAMEWORK": {
+          "median": 12.804573,
+          "q1": 5.62454,
+          "q3": 20.03978,
+          "iqr": 14.41524,
+          "n": 5.0,
+          "min": 4.629513,
+          "max": 78.105362
+        },
+        "GC": {
+          "median": 0.006957,
+          "q1": 0.0063475,
+          "q3": 0.0082755,
+          "iqr": 0.001928,
+          "n": 3.0,
+          "min": 0.005738,
+          "max": 0.009594
+        },
+        "HTTP_CLIENT": {
+          "median": 0.19730150000000002,
+          "q1": 0.17861175,
+          "q3": 0.21599125,
+          "iqr": 0.03737949999999998,
+          "n": 2.0,
+          "min": 0.159922,
+          "max": 0.234681
+        },
+        "ORCH_DISPATCH": {
+          "median": 16.522767,
+          "q1": 2.238652,
+          "q3": 19.740681,
+          "iqr": 17.502029,
+          "n": 5.0,
+          "min": 2.22528,
+          "max": 30.675928
+        },
+        "ORCH_SETUP": {
+          "median": 16.591154,
+          "q1": 10.140299,
+          "q3": 19.150804,
+          "iqr": 9.010505,
+          "n": 5.0,
+          "min": 7.709905,
+          "max": 22.629544
+        },
+        "RESIDUAL_UNATTRIBUTED": {
+          "median": 4e-06,
+          "q1": 4e-06,
+          "q3": 4e-06,
+          "iqr": 0.0,
+          "n": 5.0,
+          "min": 3e-06,
+          "max": 3.540453
+        },
+        "SERIALIZATION": {
+          "median": 0.145898,
+          "q1": 0.035854,
+          "q3": 0.151582,
+          "iqr": 0.115728,
+          "n": 5.0,
+          "min": 0.014294,
+          "max": 0.258819
+        },
+        "THREADPOOL": {
+          "median": 12.354253,
+          "q1": 2.624807,
+          "q3": 15.601633,
+          "iqr": 12.976825999999999,
+          "n": 5.0,
+          "min": 2.189627,
+          "max": 25.31334
+        },
+        "TOKENIZATION": {
+          "median": 6.69289,
+          "q1": 1.699273,
+          "q3": 8.267866,
+          "iqr": 6.568593,
+          "n": 5.0,
+          "min": 0.919292,
+          "max": 28.152761
+        },
+        "TOOL_COMPUTE": {
+          "median": 18.0112675,
+          "q1": 10.95066525,
+          "q3": 218.8050725,
+          "iqr": 207.85440725,
+          "n": 4.0,
+          "min": 0.699987,
+          "max": 810.255359
+        }
+      },
+      "comparison_type": "distribution_over_seeds",
+      "pooled_tool_compute_pct": {
+        "median": 14.969385373218637,
+        "q1": 3.1443308346668912,
+        "q3": 18.949985732146363,
+        "iqr": 15.80565489747947,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 83.27262794624394
+      },
+      "pooled_orch_pct": {
+        "median": 40.52056909752876,
+        "q1": 34.26167272449918,
+        "q3": 53.25716012701288,
+        "iqr": 18.995487402513703,
+        "n": 5.0,
+        "min": 4.857794631989104,
+        "max": 55.60605744125326
+      },
+      "pooled_orch_measured_pct": {
+        "median": 40.52056909752876,
+        "q1": 34.26167272449918,
+        "q3": 53.25716012701288,
+        "iqr": 18.995487402513703,
+        "n": 5.0,
+        "min": 4.857794631989104,
+        "max": 55.60605744125326
+      },
+      "pooled_orch_reconcile_pct": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "pooled_residual_unattributed_pct": {
+        "median": 1.7967938459810777e-05,
+        "q1": 3.5003474226079965e-06,
+        "q3": 2.144183933243835e-05,
+        "iqr": 1.7941491909830353e-05,
+        "n": 5.0,
+        "min": 3.1256638128522545e-06,
+        "max": 0.3638640857544309
+      },
+      "pooled_measured_pct": {
+        "median": 99.99998203206154,
+        "q1": 99.99997855816066,
+        "q3": 99.99999649965258,
+        "iqr": 1.7941491918804786e-05,
+        "n": 5.0,
+        "min": 99.63613591424557,
+        "max": 99.99999687433619
+      },
+      "pooled_step_inferred_pct": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "pooled_residual_provenance_pct": {
+        "median": 1.7967938459810777e-05,
+        "q1": 3.5003474226079965e-06,
+        "q3": 2.144183933243835e-05,
+        "iqr": 1.7941491909830353e-05,
+        "n": 5.0,
+        "min": 3.1256638128522545e-06,
+        "max": 0.3638640857544309
+      },
+      "pooled_harness_apu_pct": {
+        "median": 59.02545724797733,
+        "q1": 47.65174191368892,
+        "q3": 59.79971138998849,
+        "iqr": 12.147969476299565,
+        "n": 5.0,
+        "min": 5.734110301775151,
+        "max": 62.55823871585682
+      },
+      "pooled_harness_strict_pct": {
+        "median": 59.02545724797733,
+        "q1": 47.65174191368892,
+        "q3": 59.79971138998849,
+        "iqr": 12.147969476299565,
+        "n": 5.0,
+        "min": 5.734110301775151,
+        "max": 62.55823871585682
+      },
+      "pooled_harness_broad_pct": {
+        "median": 85.03061150111755,
+        "q1": 81.04161518421309,
+        "q3": 96.85565119739465,
+        "iqr": 15.814036013181564,
+        "n": 5.0,
+        "min": 16.362792974060287,
+        "max": 99.96922023963829
+      },
+      "pooled_client_http_pct": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "pooled_client_parse_pct": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.0
+      },
+      "pooled_framework_pct": {
+        "median": 20.879205054506784,
+        "q1": 11.205113524536486,
+        "q3": 24.816318483358668,
+        "iqr": 13.611204958822182,
+        "n": 5.0,
+        "min": 8.027146847211041,
+        "max": 25.265347146186024
+      },
+      "pooled_threadpool_pct": {
+        "median": 11.737407582992248,
+        "q1": 10.811044411699278,
+        "q3": 11.790592661220135,
+        "iqr": 0.9795482495208567,
+        "n": 5.0,
+        "min": 2.601535825074098,
+        "max": 16.25515322983385
+      },
+      "pooled_event_loop_pct": {
+        "median": 0.0,
+        "q1": 0.0,
+        "q3": 0.0,
+        "iqr": 0.0,
+        "n": 5.0,
+        "min": 0.0,
+        "max": 0.0
+      }
+    }
+  },
+  "saturation": null,
+  "capacity": {
+    "n_max_measured": 1,
+    "binding_constraint": "unknown",
+    "quotable_as_cpu_saturation": false,
+    "harness_strict_fraction": 0.5902545724797733,
+    "harness_broad_fraction": 0.8503061150111755,
+    "k_strict": 2.4405397420832378,
+    "k_broad": 6.680299599911216,
+    "n_max_counterfactual_strict": 2.4405397420832378,
+    "n_max_counterfactual_broad": 6.680299599911216,
+    "host_cpu_ms_per_session_measured": 95.979612,
+    "host_cpu_ms_per_session_strict_removed": 39.32720715216548,
+    "host_cpu_ms_per_session_broad_removed": 14.367561000000002,
+    "formula": "k = 1 / (1 - f), f = pooled harness fraction of host CPU at N_max; N_max_counterfactual = N_max_measured * k (applied to CPU-bound headroom)",
+    "caveat": "N_max / k are NOT quotable as CPU saturation until median host util >85% (CPU-bound)."
+  },
+  "per_run": [
+    {
+      "workers": 1,
+      "level": 1,
+      "sessions": 1,
+      "seed": 0,
+      "sampled_task_ids": [
+        "CH-01"
+      ],
+      "batch_host_cpu_ms": 114.274371,
+      "batch_wall_s": 55.43173686,
+      "throughput_sessions_per_min": 1.0824124120724872,
+      "host_cpu_ms_per_session": 114.274371,
+      "pooled_tool_compute_pct": 18.949985732146363,
+      "pooled_orch_pct": 34.26167272449918,
+      "pooled_orch_measured_pct": 34.26167272449918,
+      "pooled_orch_reconcile_pct": 0.0,
+      "pooled_residual_unattributed_pct": 3.5003474226079965e-06,
+      "pooled_measured_pct": 99.99999649965258,
+      "pooled_step_inferred_pct": 0.0,
+      "pooled_residual_provenance_pct": 3.5003474226079965e-06,
+      "pooled_harness_apu_pct": 59.02545724797733,
+      "pooled_harness_strict_pct": 59.02545724797733,
+      "pooled_harness_broad_pct": 81.04161518421309,
+      "pooled_client_http_pct": 0.0,
+      "pooled_client_parse_pct": 0.0,
+      "pooled_framework_pct": 11.205113524536486,
+      "pooled_threadpool_pct": 10.811044411699278,
+      "pooled_event_loop_pct": 0.0,
+      "category_cpu_ms": {
+        "ORCH_SETUP": 22.629544,
+        "GC": 0.009594,
+        "TOKENIZATION": 28.152761,
+        "TOOL_COMPUTE": 21.654977,
+        "SERIALIZATION": 0.145898,
+        "FRAMEWORK": 12.804573,
+        "ORCH_DISPATCH": 16.522767,
+        "THREADPOOL": 12.354253,
+        "RESIDUAL_UNATTRIBUTED": 4e-06
+      },
+      "orch_dispatch_decisions": 8,
+      "orch_dispatch_us_per_decision": 2065.345875,
+      "gc_ms_per_session": 0.009594,
+      "residual_provenance_ms_per_session": 4e-06,
+      "turn_transition_latency_ms": {
+        "p50": 4.456282,
+        "p99": 6.393277029999999,
+        "n": 4,
+        "max": 6.428209
+      },
+      "turn_transition_latency_source": "llm_response_to_tool_entry",
+      "sysmon": {
+        "status": "ok",
+        "n_samples": 55,
+        "cpu_pct_median": 0.4,
+        "cpu_pct_max": 8.0,
+        "ctx_switches": 226067,
+        "loadavg_start": [
+          0.722,
+          0.583,
+          0.278
+        ],
+        "loadavg_end": [
+          0.459,
+          0.542,
+          0.28
+        ]
+      },
+      "residual_fraction": 0.0,
+      "invariant_pass": true,
+      "audit_pass": true,
+      "per_session": [
+        {
+          "session_id": "agent_0",
+          "task_id": "CH-01",
+          "wall_s": 29.752989533000004,
+          "process_cpu_ms": 114.274371,
+          "turns": 9,
+          "tool_call_counts": {
+            "code_exec": 3,
+            "calculator": 1
+          },
+          "orch_measured_ms": 39.152311,
+          "orch_reconcile_ms": 0.0,
+          "gc_ms": 0.009594,
+          "residual_provenance_ms": 4e-06,
+          "reconcile_ms": 4e-06,
+          "n_turn_transitions": 4
+        }
+      ]
+    },
+    {
+      "workers": 1,
+      "level": 1,
+      "sessions": 1,
+      "seed": 1,
+      "sampled_task_ids": [
+        "CH-02"
+      ],
+      "batch_host_cpu_ms": 95.979612,
+      "batch_wall_s": 36.617840305000016,
+      "throughput_sessions_per_min": 1.6385455695978677,
+      "host_cpu_ms_per_session": 95.979612,
+      "pooled_tool_compute_pct": 14.969385373218637,
+      "pooled_orch_pct": 40.52056909752876,
+      "pooled_orch_measured_pct": 40.52056909752876,
+      "pooled_orch_reconcile_pct": 0.0,
+      "pooled_residual_unattributed_pct": 3.1256638128522545e-06,
+      "pooled_measured_pct": 99.99999687433619,
+      "pooled_step_inferred_pct": 0.0,
+      "pooled_residual_provenance_pct": 3.1256638128522545e-06,
+      "pooled_harness_apu_pct": 47.65174191368892,
+      "pooled_harness_strict_pct": 47.65174191368892,
+      "pooled_harness_broad_pct": 85.03061150111755,
+      "pooled_client_http_pct": 0.0,
+      "pooled_client_parse_pct": 0.0,
+      "pooled_framework_pct": 20.879205054506784,
+      "pooled_threadpool_pct": 16.25515322983385,
+      "pooled_event_loop_pct": 0.0,
+      "category_cpu_ms": {
+        "ORCH_SETUP": 19.150804,
+        "TOKENIZATION": 6.69289,
+        "TOOL_COMPUTE": 14.367558,
+        "SERIALIZATION": 0.151582,
+        "FRAMEWORK": 20.03978,
+        "ORCH_DISPATCH": 19.740681,
+        "HTTP_CLIENT": 0.234681,
+        "THREADPOOL": 15.601633,
+        "RESIDUAL_UNATTRIBUTED": 3e-06
+      },
+      "orch_dispatch_decisions": 10,
+      "orch_dispatch_us_per_decision": 1974.0681,
+      "gc_ms_per_session": 0.0,
+      "residual_provenance_ms_per_session": 3e-06,
+      "turn_transition_latency_ms": {
+        "p50": 3.954219,
+        "p99": 5.3205484,
+        "n": 5,
+        "max": 5.368186
+      },
+      "turn_transition_latency_source": "llm_response_to_tool_entry",
+      "sysmon": {
+        "status": "ok",
+        "n_samples": 36,
+        "cpu_pct_median": 0.0,
+        "cpu_pct_max": 4.8,
+        "ctx_switches": 1810,
+        "loadavg_start": [
+          0.459,
+          0.542,
+          0.28
+        ],
+        "loadavg_end": [
+          0.234,
+          0.473,
+          0.267
+        ]
+      },
+      "residual_fraction": 0.0,
+      "invariant_pass": true,
+      "audit_pass": true,
+      "per_session": [
+        {
+          "session_id": "agent_0",
+          "task_id": "CH-02",
+          "wall_s": 36.60525758700004,
+          "process_cpu_ms": 95.979612,
+          "turns": 11,
+          "tool_call_counts": {
+            "code_exec": 3,
+            "search": 1,
+            "calculator": 1
+          },
+          "orch_measured_ms": 38.891485,
+          "orch_reconcile_ms": 0.0,
+          "gc_ms": 0.0,
+          "residual_provenance_ms": 3e-06,
+          "reconcile_ms": 3e-06,
+          "n_turn_transitions": 5
+        }
+      ]
+    },
+    {
+      "workers": 1,
+      "level": 1,
+      "sessions": 1,
+      "seed": 2,
+      "sampled_task_ids": [
+        "RH-02"
+      ],
+      "batch_host_cpu_ms": 973.015238,
+      "batch_wall_s": 45.888438479,
+      "throughput_sessions_per_min": 1.3075188868642347,
+      "host_cpu_ms_per_session": 973.015238,
+      "pooled_tool_compute_pct": 83.27262794624394,
+      "pooled_orch_pct": 4.857794631989104,
+      "pooled_orch_measured_pct": 4.857794631989104,
+      "pooled_orch_reconcile_pct": 0.0,
+      "pooled_residual_unattributed_pct": 0.3638640857544309,
+      "pooled_measured_pct": 99.63613591424557,
+      "pooled_step_inferred_pct": 0.0,
+      "pooled_residual_provenance_pct": 0.3638640857544309,
+      "pooled_harness_apu_pct": 5.734110301775151,
+      "pooled_harness_strict_pct": 5.734110301775151,
+      "pooled_harness_broad_pct": 16.362792974060287,
+      "pooled_client_http_pct": 0.0,
+      "pooled_client_parse_pct": 0.0,
+      "pooled_framework_pct": 8.027146847211041,
+      "pooled_threadpool_pct": 2.601535825074098,
+      "pooled_event_loop_pct": 0.0,
+      "category_cpu_ms": {
+        "GC": 0.006957,
+        "ORCH_SETUP": 16.591154,
+        "TOKENIZATION": 8.267866,
+        "TOOL_COMPUTE": 810.255359,
+        "SERIALIZATION": 0.258819,
+        "FRAMEWORK": 78.105362,
+        "ORCH_DISPATCH": 30.675928,
+        "THREADPOOL": 25.31334,
+        "RESIDUAL_UNATTRIBUTED": 3.540453
+      },
+      "orch_dispatch_decisions": 14,
+      "orch_dispatch_us_per_decision": 2191.137714285714,
+      "gc_ms_per_session": 0.006957,
+      "residual_provenance_ms_per_session": 3.540453,
+      "turn_transition_latency_ms": {
+        "p50": 4.326156,
+        "p99": 6.62537548,
+        "n": 7,
+        "max": 6.689428
+      },
+      "turn_transition_latency_source": "llm_response_to_tool_entry",
+      "sysmon": {
+        "status": "ok",
+        "n_samples": 45,
+        "cpu_pct_median": 0.1,
+        "cpu_pct_max": 9.1,
+        "ctx_switches": 43987,
+        "loadavg_start": [
+          0.234,
+          0.473,
+          0.267
+        ],
+        "loadavg_end": [
+          0.162,
+          0.42,
+          0.259
+        ]
+      },
+      "residual_fraction": 0.0,
+      "invariant_pass": true,
+      "audit_pass": true,
+      "per_session": [
+        {
+          "session_id": "agent_0",
+          "task_id": "RH-02",
+          "wall_s": 45.876083068000014,
+          "process_cpu_ms": 973.015238,
+          "turns": 15,
+          "tool_call_counts": {
+            "retrieve": 6,
+            "calculator": 1
+          },
+          "orch_measured_ms": 47.267082,
+          "orch_reconcile_ms": 0.0,
+          "gc_ms": 0.006957,
+          "residual_provenance_ms": 3.540453,
+          "reconcile_ms": 3.540453,
+          "n_turn_transitions": 7
+        }
+      ]
+    },
+    {
+      "workers": 1,
+      "level": 1,
+      "sessions": 1,
+      "seed": 3,
+      "sampled_task_ids": [
+        "RE-02"
+      ],
+      "batch_host_cpu_ms": 18.655116,
+      "batch_wall_s": 5.60576131199997,
+      "throughput_sessions_per_min": 10.70327412470471,
+      "host_cpu_ms_per_session": 18.655116,
+      "pooled_tool_compute_pct": 0.0,
+      "pooled_orch_pct": 53.25716012701288,
+      "pooled_orch_measured_pct": 53.25716012701288,
+      "pooled_orch_reconcile_pct": 0.0,
+      "pooled_residual_unattributed_pct": 2.144183933243835e-05,
+      "pooled_measured_pct": 99.99997855816066,
+      "pooled_step_inferred_pct": 0.0,
+      "pooled_residual_provenance_pct": 2.144183933243835e-05,
+      "pooled_harness_apu_pct": 62.55823871585682,
+      "pooled_harness_strict_pct": 62.55823871585682,
+      "pooled_harness_broad_pct": 99.96922023963829,
+      "pooled_client_http_pct": 0.0,
+      "pooled_client_parse_pct": 0.0,
+      "pooled_framework_pct": 24.816318483358668,
+      "pooled_threadpool_pct": 11.737407582992248,
+      "pooled_event_loop_pct": 0.0,
+      "category_cpu_ms": {
+        "ORCH_SETUP": 7.709905,
+        "TOKENIZATION": 1.699273,
+        "GC": 0.005738,
+        "HTTP_CLIENT": 0.159922,
+        "SERIALIZATION": 0.035854,
+        "FRAMEWORK": 4.629513,
+        "ORCH_DISPATCH": 2.22528,
+        "THREADPOOL": 2.189627,
+        "RESIDUAL_UNATTRIBUTED": 4e-06
+      },
+      "orch_dispatch_decisions": 2,
+      "orch_dispatch_us_per_decision": 1112.64,
+      "gc_ms_per_session": 0.005738,
+      "residual_provenance_ms_per_session": 4e-06,
+      "turn_transition_latency_ms": {
+        "p50": 4.546453,
+        "p99": 4.546453,
+        "n": 1,
+        "max": 4.546453
+      },
+      "turn_transition_latency_source": "llm_response_to_tool_entry",
+      "sysmon": {
+        "status": "ok",
+        "n_samples": 5,
+        "cpu_pct_median": 0.0,
+        "cpu_pct_max": 4.0,
+        "ctx_switches": 451,
+        "loadavg_start": [
+          0.162,
+          0.42,
+          0.259
+        ],
+        "loadavg_end": [
+          0.149,
+          0.413,
+          0.258
+        ]
+      },
+      "residual_fraction": 0.0,
+      "invariant_pass": true,
+      "audit_pass": true,
+      "per_session": [
+        {
+          "session_id": "agent_0",
+          "task_id": "RE-02",
+          "wall_s": 5.597993425000027,
+          "process_cpu_ms": 18.655116,
+          "turns": 3,
+          "tool_call_counts": {
+            "search": 1
+          },
+          "orch_measured_ms": 9.935185,
+          "orch_reconcile_ms": 0.0,
+          "gc_ms": 0.005738,
+          "residual_provenance_ms": 4e-06,
+          "reconcile_ms": 4e-06,
+          "n_turn_transitions": 1
+        }
+      ]
+    },
+    {
+      "workers": 1,
+      "level": 1,
+      "sessions": 1,
+      "seed": 4,
+      "sampled_task_ids": [
+        "RE-01"
+      ],
+      "batch_host_cpu_ms": 22.261875,
+      "batch_wall_s": 9.55344691700003,
+      "throughput_sessions_per_min": 6.280455684872447,
+      "host_cpu_ms_per_session": 22.261875,
+      "pooled_tool_compute_pct": 3.1443308346668912,
+      "pooled_orch_pct": 55.60605744125326,
+      "pooled_orch_measured_pct": 55.60605744125326,
+      "pooled_orch_reconcile_pct": 0.0,
+      "pooled_residual_unattributed_pct": 1.7967938459810777e-05,
+      "pooled_measured_pct": 99.99998203206154,
+      "pooled_step_inferred_pct": 0.0,
+      "pooled_residual_provenance_pct": 1.7967938459810777e-05,
+      "pooled_harness_apu_pct": 59.79971138998849,
+      "pooled_harness_strict_pct": 59.79971138998849,
+      "pooled_harness_broad_pct": 96.85565119739465,
+      "pooled_client_http_pct": 0.0,
+      "pooled_client_parse_pct": 0.0,
+      "pooled_framework_pct": 25.265347146186024,
+      "pooled_threadpool_pct": 11.790592661220135,
+      "pooled_event_loop_pct": 0.0,
+      "category_cpu_ms": {
+        "ORCH_SETUP": 10.140299,
+        "TOKENIZATION": 0.919292,
+        "TOOL_COMPUTE": 0.699987,
+        "SERIALIZATION": 0.014294,
+        "FRAMEWORK": 5.62454,
+        "ORCH_DISPATCH": 2.238652,
+        "THREADPOOL": 2.624807,
+        "RESIDUAL_UNATTRIBUTED": 4e-06
+      },
+      "orch_dispatch_decisions": 2,
+      "orch_dispatch_us_per_decision": 1119.326,
+      "gc_ms_per_session": 0.0,
+      "residual_provenance_ms_per_session": 4e-06,
+      "turn_transition_latency_ms": {
+        "p50": 4.654932,
+        "p99": 4.654932,
+        "n": 1,
+        "max": 4.654932
+      },
+      "turn_transition_latency_source": "llm_response_to_tool_entry",
+      "sysmon": {
+        "status": "ok",
+        "n_samples": 9,
+        "cpu_pct_median": 0.1,
+        "cpu_pct_max": 4.6,
+        "ctx_switches": 710,
+        "loadavg_start": [
+          0.149,
+          0.413,
+          0.258
+        ],
+        "loadavg_end": [
+          0.2,
+          0.415,
+          0.261
+        ]
+      },
+      "residual_fraction": 0.0,
+      "invariant_pass": true,
+      "audit_pass": true,
+      "per_session": [
+        {
+          "session_id": "agent_0",
+          "task_id": "RE-01",
+          "wall_s": 9.540936558999988,
+          "process_cpu_ms": 22.261875,
+          "turns": 3,
+          "tool_call_counts": {
+            "calculator": 1
+          },
+          "orch_measured_ms": 12.378951,
+          "orch_reconcile_ms": 0.0,
+          "gc_ms": 0.0,
+          "residual_provenance_ms": 4e-06,
+          "reconcile_ms": 4e-06,
+          "n_turn_transitions": 1
+        }
+      ]
+    }
+  ],
+  "per_run_artifacts": [
+    {
+      "experiment": "real_agent_breakdown",
+      "result_validity": "debug_only",
+      "generated_utc": "2026-07-09T15:17:38.235426+00:00",
+      "setup_ref": {
+        "setup_digest": "26ea2d5f0707a651",
+        "task_suite_digest": "a88a9e1058964219",
+        "cpu_model": "Intel(R) Core(TM) Ultra 5 325"
+      },
+      "config": {
+        "profile": "mixed",
+        "payload_profile": "locality_ablation",
+        "search_locality": "remote",
+        "retrieve_locality": "local",
+        "seed": 0,
+        "sessions": 1,
+        "workers": 1,
+        "level": 1,
+        "sampled_task_ids": [
+          "CH-01"
+        ],
+        "task_sampling": "with_replacement (14-task main pool, rng sweep-{level}-{seed})",
+        "mode": "threads/scripted",
+        "llm_median_scale": 2.2222,
+        "instr_version": 3,
+        "instr_mode": "throttle"
+      },
+      "batch_wall_s": 55.43173686,
+      "sysmon": {
+        "status": "ok",
+        "interval_s": 1.0,
+        "n_samples": 55,
+        "samples": [
+          {
+            "t_s": 1.002,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 2.002,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 3.003,
+            "cpu_pct": 5.1
+          },
+          {
+            "t_s": 4.003,
+            "cpu_pct": 3.8
+          },
+          {
+            "t_s": 5.003,
+            "cpu_pct": 6.3
+          },
+          {
+            "t_s": 6.004,
+            "cpu_pct": 7.3
+          },
+          {
+            "t_s": 7.004,
+            "cpu_pct": 8.0
+          },
+          {
+            "t_s": 8.004,
+            "cpu_pct": 7.7
+          },
+          {
+            "t_s": 9.005,
+            "cpu_pct": 7.5
+          },
+          {
+            "t_s": 10.005,
+            "cpu_pct": 5.0
+          },
+          {
+            "t_s": 11.005,
+            "cpu_pct": 3.6
+          },
+          {
+            "t_s": 12.006,
+            "cpu_pct": 3.3
+          },
+          {
+            "t_s": 13.006,
+            "cpu_pct": 5.2
+          },
+          {
+            "t_s": 14.007,
+            "cpu_pct": 4.5
+          },
+          {
+            "t_s": 15.007,
+            "cpu_pct": 3.6
+          },
+          {
+            "t_s": 16.007,
+            "cpu_pct": 2.7
+          },
+          {
+            "t_s": 17.008,
+            "cpu_pct": 5.6
+          },
+          {
+            "t_s": 18.008,
+            "cpu_pct": 4.2
+          },
+          {
+            "t_s": 19.009,
+            "cpu_pct": 4.7
+          },
+          {
+            "t_s": 20.009,
+            "cpu_pct": 4.9
+          },
+          {
+            "t_s": 21.01,
+            "cpu_pct": 4.2
+          },
+          {
+            "t_s": 22.01,
+            "cpu_pct": 3.7
+          },
+          {
+            "t_s": 23.01,
+            "cpu_pct": 3.1
+          },
+          {
+            "t_s": 24.011,
+            "cpu_pct": 3.7
+          },
+          {
+            "t_s": 25.011,
+            "cpu_pct": 3.6
+          },
+          {
+            "t_s": 26.012,
+            "cpu_pct": 3.4
+          },
+          {
+            "t_s": 27.012,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 28.013,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 29.014,
+            "cpu_pct": 0.2
+          },
+          {
+            "t_s": 30.014,
+            "cpu_pct": 0.9
+          },
+          {
+            "t_s": 31.014,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 32.015,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 33.016,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 34.016,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 35.017,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 36.018,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 37.018,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 38.02,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 39.02,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 40.021,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 41.021,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 42.022,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 43.023,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 44.023,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 45.024,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 46.025,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 47.025,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 48.026,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 49.026,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 50.027,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 51.027,
+            "cpu_pct": 0.2
+          },
+          {
+            "t_s": 52.028,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 53.029,
+            "cpu_pct": 0.5
+          },
+          {
+            "t_s": 54.029,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 55.03,
+            "cpu_pct": 0.0
+          }
+        ],
+        "cpu_pct_median": 0.4,
+        "cpu_pct_max": 8.0,
+        "ctx_switches": 226067,
+        "loadavg_start": [
+          0.722,
+          0.583,
+          0.278
+        ],
+        "loadavg_end": [
+          0.459,
+          0.542,
+          0.28
+        ]
+      },
+      "run": {
+        "env": {},
+        "config": {
+          "concurrency": 1,
+          "profile": "mixed",
+          "payload_profile": "locality_ablation",
+          "search_locality": "remote",
+          "retrieve_locality": "local",
+          "seed": 0,
+          "mode": "threads",
+          "backend": "scripted",
+          "llm_median_scale": 2.2222,
+          "workers": 1,
+          "total_cpu_basis": "process_time_all_threads",
+          "batch_process_cpu_ns": 129742128,
+          "session_process_cpu_sum_ns": 114274371,
+          "batch_reconcile_ns": 0,
+          "session_reconcile": true,
+          "worker_thread_cpu_ns": 78936016,
+          "instr_version": 3,
+          "instr_mode": "throttle",
+          "task_sampling": "explicit_task_ids",
+          "task_ids": [
+            "CH-01"
+          ]
+        },
+        "per_category": {
+          "ORCH_SETUP": {
+            "cpu_ns": 22629544,
+            "wall_ns": 3792451378,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "GC": {
+            "cpu_ns": 9594,
+            "wall_ns": 9943,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "TOKENIZATION": {
+            "cpu_ns": 28152761,
+            "wall_ns": 178005836,
+            "bytes_in": 15996,
+            "bytes_out": 0,
+            "count": 9
+          },
+          "TOOL_COMPUTE": {
+            "cpu_ns": 21654977,
+            "wall_ns": 22855000,
+            "bytes_in": 437,
+            "bytes_out": 0,
+            "count": 4
+          },
+          "SERIALIZATION": {
+            "cpu_ns": 145898,
+            "wall_ns": 151615,
+            "bytes_in": 0,
+            "bytes_out": 9606,
+            "count": 4
+          },
+          "FRAMEWORK": {
+            "cpu_ns": 12804573,
+            "wall_ns": 13250099,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 5
+          },
+          "ORCH_DISPATCH": {
+            "cpu_ns": 16522767,
+            "wall_ns": 25738738193,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 8
+          },
+          "THREADPOOL": {
+            "cpu_ns": 12354253,
+            "wall_ns": 12803001,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "RESIDUAL_UNATTRIBUTED": {
+            "cpu_ns": 4,
+            "wall_ns": 4,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          }
+        },
+        "per_session": [
+          {
+            "session_id": "agent_0",
+            "task_id": "CH-01",
+            "turns": 9,
+            "plan_len": 5,
+            "wall_s": 29.752989533000004,
+            "thread_cpu_ns": 114274371,
+            "process_cpu_ns": 114274371,
+            "instrumented_cpu_ns": 114274371,
+            "reconcile_cpu_ns": 4,
+            "orch_measured_cpu_ns": 39152311,
+            "orch_reconcile_cpu_ns": 0,
+            "residual_unattributed_cpu_ns": 4,
+            "parallel_cpu_trim_ns": 4150827,
+            "tool_call_counts": {
+              "code_exec": 3,
+              "calculator": 1
+            },
+            "tool_call_sequence": [
+              {
+                "tool": "code_exec",
+                "query": "{\"stdout\": \"21171191\", \"exit_code\": 0, \"code_bytes\": 245, \"fallback\": false, \"query\": \"\\nlimit = 20000\\nsieve = [True] * limit\\nsieve[0] = sieve[1] = False\\nfor i in range(2, int(limit ** 0.5) + 1):\\n    if sieve[i]:\\n        for j in range(i * i, limit, i",
+                "llm_step": 0
+              },
+              {
+                "tool": "code_exec",
+                "query": "{\"stdout\": \"49994\", \"exit_code\": 0, \"code_bytes\": 92, \"fallback\": false, \"query\": \"\\nxs = [(i * 2654435761) % 100003 for i in range(30000)]\\nxs.sort()\\nresult = xs[len(xs) // 2]\\n\", \"padding\": \"step under garden sound late recipe train detail water quickly",
+                "llm_step": 2
+              },
+              {
+                "tool": "calculator",
+                "query": "{\"expression\": \"21171191 / 1000000\", \"engine\": \"sympy\", \"query\": \"21171191 / 1000000\", \"value\": 21.171191, \"padding\": \"plan value after after slowly rarely final plan energy metal next apart answer previous large early sound small with first energy step sm",
+                "llm_step": 4
+              },
+              {
+                "tool": "code_exec",
+                "query": "{\"stdout\": \"544942611\", \"exit_code\": 0, \"code_bytes\": 82, \"fallback\": false, \"query\": \"\\na, b = 0, 1\\nfor _ in range(50000):\\n    a, b = b, (a + b) % 1000000007\\nresult = a\\n\", \"padding\": \"garden schedule stone value light an metal with result metal an lar",
+                "llm_step": 6
+              }
+            ],
+            "turn_boundaries_s": [
+              3.965618,
+              3.974435,
+              9.737199,
+              9.746351,
+              24.54612,
+              24.554847,
+              26.772607,
+              26.792077,
+              29.752014
+            ],
+            "turn_transition_ms": [
+              5.26381,
+              3.465908,
+              6.428209,
+              3.648754
+            ],
+            "backend": "scripted",
+            "replay": false,
+            "provenance": {
+              "measured": 114274367,
+              "step_inferred": 0,
+              "residual": 4
+            },
+            "search_locality": "remote",
+            "retrieve_locality": "local"
+          }
+        ],
+        "per_session_category": {
+          "agent_0": {
+            "ORCH_SETUP": {
+              "cpu_ns": 22629544,
+              "wall_ns": 3792451378,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "GC": {
+              "cpu_ns": 9594,
+              "wall_ns": 9943,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 28152761,
+              "wall_ns": 178005836,
+              "bytes_in": 15996,
+              "bytes_out": 0,
+              "count": 9
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 21654977,
+              "wall_ns": 22855000,
+              "bytes_in": 437,
+              "bytes_out": 0,
+              "count": 4
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 145898,
+              "wall_ns": 151615,
+              "bytes_in": 0,
+              "bytes_out": 9606,
+              "count": 4
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 12804573,
+              "wall_ns": 13250099,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 5
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 16522767,
+              "wall_ns": 25738738193,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 8
+            },
+            "THREADPOOL": {
+              "cpu_ns": 12354253,
+              "wall_ns": 12803001,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 4,
+              "wall_ns": 4,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          }
+        },
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "totals": {
+          "thread_cpu_ns": 114274371,
+          "wall_ns": 29758765074,
+          "instrumented_cpu_ns": 114274371
+        },
+        "os_times_user_sys": {
+          "user": 0.10000000000000009,
+          "system": 0.029999999999999805
+        },
+        "timeline": [],
+        "provenance_totals": {
+          "measured": 114274367,
+          "step_inferred": 0,
+          "residual": 4
+        },
+        "provenance_detail": {
+          "ORCH_SETUP|agent_0|locality_ablation|measured": 22629544,
+          "GC|agent_0|locality_ablation|measured": 9594,
+          "TOKENIZATION|agent_0|locality_ablation|measured": 28152761,
+          "TOOL_COMPUTE|agent_0|locality_ablation|measured": 21654977,
+          "SERIALIZATION|agent_0|locality_ablation|measured": 145898,
+          "FRAMEWORK|agent_0|locality_ablation|measured": 12804573,
+          "ORCH_DISPATCH|agent_0|locality_ablation|measured": 16522767,
+          "THREADPOOL|agent_0|locality_ablation|measured": 12354253,
+          "RESIDUAL_UNATTRIBUTED|agent_0|locality_ablation|residual": 4
+        }
+      },
+      "per_task": {
+        "CH-01": {
+          "categories": {
+            "ORCH_SETUP": {
+              "cpu_ns": 22629544,
+              "wall_ns": 3792451378,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "GC": {
+              "cpu_ns": 9594,
+              "wall_ns": 9943,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 28152761,
+              "wall_ns": 178005836,
+              "bytes_in": 15996,
+              "bytes_out": 0,
+              "count": 9
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 21654977,
+              "wall_ns": 22855000,
+              "bytes_in": 437,
+              "bytes_out": 0,
+              "count": 4
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 145898,
+              "wall_ns": 151615,
+              "bytes_in": 0,
+              "bytes_out": 9606,
+              "count": 4
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 12804573,
+              "wall_ns": 13250099,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 5
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 16522767,
+              "wall_ns": 25738738193,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 8
+            },
+            "THREADPOOL": {
+              "cpu_ns": 12354253,
+              "wall_ns": 12803001,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 4,
+              "wall_ns": 4,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          },
+          "sessions": [
+            "agent_0"
+          ],
+          "instrumented_cpu_ns": 114274371,
+          "amenable_strict_ns": 80255543,
+          "amenable_broad_ns": 92609796,
+          "amenable_strict_share": 0.7023057077251381,
+          "amenable_broad_share": 0.8104161518421309
+        }
+      },
+      "per_task_wall_cpu": {
+        "per_task": {
+          "CH-01": {
+            "session_id": "agent_0",
+            "session_wall_s": 29.752989533000004,
+            "llm_io_wait_s": 0.0,
+            "remote_tool_io_wait_s": 0.0,
+            "non_llm_wall_s": 29.752989533000004,
+            "host_cpu_ms": 114.274371,
+            "llm_io_pct_of_session_wall": 0.0,
+            "remote_tool_io_pct_of_session_wall": 0.0,
+            "host_cpu_pct_of_session_wall": 0.38407693745616583,
+            "tool_cpu_ms": 21.654977,
+            "harness_cpu_ms": 67.460564,
+            "cpu_by_category_ms": {
+              "ORCH_SETUP": 22.629544,
+              "GC": 0.009594,
+              "TOKENIZATION": 28.152761,
+              "TOOL_COMPUTE": 21.654977,
+              "SERIALIZATION": 0.145898,
+              "FRAMEWORK": 12.804573,
+              "ORCH_DISPATCH": 16.522767,
+              "THREADPOOL": 12.354253,
+              "RESIDUAL_UNATTRIBUTED": 4e-06
+            },
+            "tool_call_counts": {
+              "code_exec": 3,
+              "calculator": 1
+            }
+          }
+        },
+        "totals": {
+          "session_wall_s": 29.752989533000004,
+          "llm_io_wait_s": 0.0,
+          "remote_tool_io_wait_s": 0.0,
+          "host_cpu_ms": 114.274371,
+          "llm_io_pct_of_session_wall": 0.0,
+          "remote_tool_io_pct_of_session_wall": 0.0,
+          "host_cpu_pct_of_session_wall": 0.38407693745616583
+        }
+      },
+      "category_averages": {
+        "overall": {
+          "task_count": 1,
+          "tasks": [
+            "CH-01"
+          ],
+          "mean_instrumented_cpu_ms": 114.274371,
+          "mean_session_wall_s": 29.752989533000004,
+          "mean_amenable_strict_share": 0.7023057077251381,
+          "mean_amenable_broad_share": 0.8104161518421309,
+          "mean_wall_frac_sum_partition": 0.8719442703136044,
+          "categories": {
+            "FRAMEWORK": {
+              "mean_cpu_ms": 12.804573,
+              "mean_cpu_share": 0.11205113524536486,
+              "mean_wall_ms": 13.250099,
+              "mean_wall_frac": 0.0004453367277699569,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "GC": {
+              "mean_cpu_ms": 0.009594,
+              "mean_cpu_share": 8.39558329312528e-05,
+              "mean_wall_ms": 0.009943,
+              "mean_wall_frac": 3.34184905653662e-07,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            },
+            "ORCH_DISPATCH": {
+              "mean_cpu_ms": 16.522767,
+              "mean_cpu_share": 0.14458856220700617,
+              "mean_wall_ms": 25738.738193,
+              "mean_wall_frac": 0.8650807396833966,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_SETUP": {
+              "mean_cpu_ms": 22.629544,
+              "mean_cpu_share": 0.19802816503798565,
+              "mean_wall_ms": 3792.451378,
+              "mean_wall_frac": null,
+              "in_wall_partition": false,
+              "wall_concurrent": false
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "mean_cpu_ms": 4e-06,
+              "mean_cpu_share": 3.500347422607997e-08,
+              "mean_wall_ms": 4e-06,
+              "mean_wall_frac": 1.344402718107863e-10,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "SERIALIZATION": {
+              "mean_cpu_ms": 0.145898,
+              "mean_cpu_share": 0.0012767342206591538,
+              "mean_wall_ms": 0.151615,
+              "mean_wall_frac": 5.09579045264809e-06,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "THREADPOOL": {
+              "mean_cpu_ms": 12.354253,
+              "mean_cpu_share": 0.10811044411699278,
+              "mean_wall_ms": 12.803001,
+              "mean_wall_frac": 0.00043030973360844214,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOKENIZATION": {
+              "mean_cpu_ms": 28.152761,
+              "mean_cpu_share": 0.2463611110141223,
+              "mean_wall_ms": 178.005836,
+              "mean_wall_frac": 0.005982788243936562,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOOL_COMPUTE": {
+              "mean_cpu_ms": 21.654977,
+              "mean_cpu_share": 0.18949985732146363,
+              "mean_wall_ms": 22.855,
+              "mean_wall_frac": 0.0007681581030588801,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            }
+          }
+        },
+        "by_archetype": {
+          "CH": {
+            "label": "code_heavy",
+            "task_count": 1,
+            "tasks": [
+              "CH-01"
+            ],
+            "mean_instrumented_cpu_ms": 114.274371,
+            "mean_session_wall_s": 29.752989533000004,
+            "mean_amenable_strict_share": 0.7023057077251381,
+            "mean_amenable_broad_share": 0.8104161518421309,
+            "mean_wall_frac_sum_partition": 0.8719442703136044,
+            "categories": {
+              "FRAMEWORK": {
+                "mean_cpu_ms": 12.804573,
+                "mean_cpu_share": 0.11205113524536486,
+                "mean_wall_ms": 13.250099,
+                "mean_wall_frac": 0.0004453367277699569,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "GC": {
+                "mean_cpu_ms": 0.009594,
+                "mean_cpu_share": 8.39558329312528e-05,
+                "mean_wall_ms": 0.009943,
+                "mean_wall_frac": 3.34184905653662e-07,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              },
+              "ORCH_DISPATCH": {
+                "mean_cpu_ms": 16.522767,
+                "mean_cpu_share": 0.14458856220700617,
+                "mean_wall_ms": 25738.738193,
+                "mean_wall_frac": 0.8650807396833966,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_SETUP": {
+                "mean_cpu_ms": 22.629544,
+                "mean_cpu_share": 0.19802816503798565,
+                "mean_wall_ms": 3792.451378,
+                "mean_wall_frac": null,
+                "in_wall_partition": false,
+                "wall_concurrent": false
+              },
+              "RESIDUAL_UNATTRIBUTED": {
+                "mean_cpu_ms": 4e-06,
+                "mean_cpu_share": 3.500347422607997e-08,
+                "mean_wall_ms": 4e-06,
+                "mean_wall_frac": 1.344402718107863e-10,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "SERIALIZATION": {
+                "mean_cpu_ms": 0.145898,
+                "mean_cpu_share": 0.0012767342206591538,
+                "mean_wall_ms": 0.151615,
+                "mean_wall_frac": 5.09579045264809e-06,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "THREADPOOL": {
+                "mean_cpu_ms": 12.354253,
+                "mean_cpu_share": 0.10811044411699278,
+                "mean_wall_ms": 12.803001,
+                "mean_wall_frac": 0.00043030973360844214,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOKENIZATION": {
+                "mean_cpu_ms": 28.152761,
+                "mean_cpu_share": 0.2463611110141223,
+                "mean_wall_ms": 178.005836,
+                "mean_wall_frac": 0.005982788243936562,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOOL_COMPUTE": {
+                "mean_cpu_ms": 21.654977,
+                "mean_cpu_share": 0.18949985732146363,
+                "mean_wall_ms": 22.855,
+                "mean_wall_frac": 0.0007681581030588801,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              }
+            }
+          }
+        },
+        "wall_diagnostics": {
+          "per_task": {
+            "CH-01": {
+              "session_wall_s": 29.752989533000004,
+              "total_category_wall_s": 29.758265069,
+              "coverage_all_categories": 1.0001773111234469,
+              "coverage_partition_categories": 0.8719442703136046,
+              "concurrent_category_wall_s": 0.022864943
+            }
+          }
+        }
+      },
+      "behavior_buckets": {
+        "session_meta": {
+          "CH-01": {
+            "behavior_bucket": "B4_code_light",
+            "behavior_label": "code_exec light (<5 calls)",
+            "task_label": "CH",
+            "turns": 9,
+            "tool_call_counts": {
+              "code_exec": 3,
+              "calculator": 1
+            },
+            "host_cpu_ms": 114.274371,
+            "above_cpu_floor": false
+          }
+        },
+        "buckets": {
+          "B4_code_light": {
+            "label": "code_exec light (<5 calls)",
+            "tasks": [
+              "CH-01"
+            ],
+            "task_labels": [
+              "CH"
+            ],
+            "mean_host_cpu_ms": 114.274371,
+            "mean_amenable_strict": 0.7023057077251381,
+            "mean_amenable_broad": 0.8104161518421309
+          }
+        },
+        "cpu_floor_ms": 200.0,
+        "note": "Buckets are assigned from realized tool calls and turn count, not from task archetype labels. Task-label tables are prompt-intent only."
+      },
+      "timer_overhead_ns_per_pair": 7521.56296,
+      "task_assignments": [
+        {
+          "task_id": "CH-01",
+          "profile": "code_heavy",
+          "goal": "What is the sum of all prime numbers below 20000? Verify with a second computation and sanity-check the magnitude.",
+          "turns": [
+            "code_exec <- limit = 20000 sieve = [True] * limit sieve[0] = sieve[1] = False for i in range(2, int(limit ** 0.5)",
+            "code_exec <- xs = [(i * 2654435761) % 100003 for i in range(30000)] xs.sort() result = xs[len(xs) // 2]",
+            "calculator <- 21171191 / 1000000",
+            "code_exec <- a, b = 0, 1 for _ in range(50000):     a, b = b, (a + b) % 1000000007 result = a",
+            "reasoning only"
+          ]
+        }
+      ],
+      "category_regions_override": {
+        "ORCH_SETUP": "REAL AGENT MODE: LangGraph first-step CPU residual (framework graph/session construction), the Phase 0 setup definition",
+        "ORCH_DISPATCH": "REAL AGENT MODE: LangGraph per-step CPU residual between stream events minus tagged tool CPU (completion handling, channel updates, handoff), the Phase 0 steady definition",
+        "PROMPT_ASSEMBLY": "REAL AGENT MODE: inside the framework, not separable; included in the ORCH buckets",
+        "CONTEXT_MGMT": "REAL AGENT MODE: inside the framework (LangGraph state channels), not separable; included in the ORCH buckets",
+        "HTTP_CLIENT": "OpenAI backend: LangChain callback wraps each LLM call (request build, response parse; network wait costs ~zero thread CPU). Remote search: mock search round-trip wall (I/O wait) also in HTTP_CLIENT.",
+        "LOGGING": "REAL AGENT MODE: not separately instrumented; inside ORCH buckets",
+        "TOOL_COMPUTE": "Local tool bodies only (code_exec, retrieve, calculator). Search is remote: HTTP envelope + I/O wait, not TOOL_COMPUTE."
+      },
+      "invariant": {
+        "total_thread_cpu_ns": 114274371,
+        "instrumented_cpu_ns": 114274371,
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "limit": 0.15,
+        "pass": true
+      },
+      "batch_attribution": {
+        "pooled_tool_compute_pct": 18.949985732146363,
+        "pooled_orch_pct": 34.26167272449918,
+        "pooled_orch_measured_pct": 34.26167272449918,
+        "pooled_orch_reconcile_pct": 0.0,
+        "pooled_residual_unattributed_pct": 3.5003474226079965e-06,
+        "pooled_measured_pct": 99.99999649965258,
+        "pooled_step_inferred_pct": 0.0,
+        "pooled_residual_provenance_pct": 3.5003474226079965e-06,
+        "pooled_harness_apu_pct": 59.02545724797733,
+        "pooled_harness_strict_pct": 59.02545724797733,
+        "pooled_harness_broad_pct": 81.04161518421309,
+        "pooled_client_http_pct": 0.0,
+        "pooled_client_parse_pct": 0.0,
+        "pooled_framework_pct": 11.205113524536486,
+        "pooled_threadpool_pct": 10.811044411699278,
+        "pooled_event_loop_pct": 0.0,
+        "batch_host_cpu_ms": 114.274371,
+        "orch_measured_pct_of_orch": 100.0,
+        "orch_reconcile_pct_of_orch": 0.0,
+        "harness_strict_definition": "harness_strict (ORCH_SETUP+ORCH_DISPATCH+TOKENIZATION+SERIALIZATION)",
+        "harness_broad_definition": "harness_broad (strict + HTTP_CLIENT + PROMPT_ASSEMBLY + CONTEXT_MGMT + LOGGING)",
+        "execution_note": "workers=1; concurrency=1 sessions"
+      },
+      "audit": {
+        "pass": true,
+        "publishable_ok": true,
+        "violations": [],
+        "warnings": [],
+        "platform": "linux",
+        "windows_tick_ms": null,
+        "min_quotable_session_cpu_ms": 50.0,
+        "n_seeds": 1,
+        "attribution_summary": {
+          "orch_measured_pct_of_host": 34.26167272449918,
+          "orch_reconcile_pct_of_host": 0.0,
+          "orch_reconcile_pct_of_orch": 0.0
+        }
+      }
+    },
+    {
+      "experiment": "real_agent_breakdown",
+      "result_validity": "debug_only",
+      "generated_utc": "2026-07-09T15:18:15.635087+00:00",
+      "setup_ref": {
+        "setup_digest": "26ea2d5f0707a651",
+        "task_suite_digest": "a88a9e1058964219",
+        "cpu_model": "Intel(R) Core(TM) Ultra 5 325"
+      },
+      "config": {
+        "profile": "mixed",
+        "payload_profile": "locality_ablation",
+        "search_locality": "remote",
+        "retrieve_locality": "local",
+        "seed": 1,
+        "sessions": 1,
+        "workers": 1,
+        "level": 1,
+        "sampled_task_ids": [
+          "CH-02"
+        ],
+        "task_sampling": "with_replacement (14-task main pool, rng sweep-{level}-{seed})",
+        "mode": "threads/scripted",
+        "llm_median_scale": 2.2222,
+        "instr_version": 3,
+        "instr_mode": "throttle"
+      },
+      "batch_wall_s": 36.617840305000016,
+      "sysmon": {
+        "status": "ok",
+        "interval_s": 1.0,
+        "n_samples": 36,
+        "samples": [
+          {
+            "t_s": 1.001,
+            "cpu_pct": 4.8
+          },
+          {
+            "t_s": 2.003,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 3.004,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 4.004,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 5.005,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 6.006,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 7.006,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 8.007,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 9.007,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 10.008,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 11.009,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 12.009,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 13.01,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 14.011,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 15.011,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 16.012,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 17.012,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 18.013,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 19.014,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 20.014,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 21.015,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 22.016,
+            "cpu_pct": 0.2
+          },
+          {
+            "t_s": 23.016,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 24.017,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 25.018,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 26.018,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 27.019,
+            "cpu_pct": 0.2
+          },
+          {
+            "t_s": 28.02,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 29.021,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 30.021,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 31.022,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 32.023,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 33.024,
+            "cpu_pct": 0.6
+          },
+          {
+            "t_s": 34.024,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 35.025,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 36.026,
+            "cpu_pct": 0.0
+          }
+        ],
+        "cpu_pct_median": 0.0,
+        "cpu_pct_max": 4.8,
+        "ctx_switches": 1810,
+        "loadavg_start": [
+          0.459,
+          0.542,
+          0.28
+        ],
+        "loadavg_end": [
+          0.234,
+          0.473,
+          0.267
+        ]
+      },
+      "run": {
+        "env": {},
+        "config": {
+          "concurrency": 1,
+          "profile": "mixed",
+          "payload_profile": "locality_ablation",
+          "search_locality": "remote",
+          "retrieve_locality": "local",
+          "seed": 1,
+          "mode": "threads",
+          "backend": "scripted",
+          "llm_median_scale": 2.2222,
+          "workers": 1,
+          "total_cpu_basis": "process_time_all_threads",
+          "batch_process_cpu_ns": 117965397,
+          "session_process_cpu_sum_ns": 95979612,
+          "batch_reconcile_ns": 0,
+          "session_reconcile": true,
+          "worker_thread_cpu_ns": 62991803,
+          "instr_version": 3,
+          "instr_mode": "throttle",
+          "task_sampling": "explicit_task_ids",
+          "task_ids": [
+            "CH-02"
+          ]
+        },
+        "per_category": {
+          "ORCH_SETUP": {
+            "cpu_ns": 19150804,
+            "wall_ns": 5808799415,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "TOKENIZATION": {
+            "cpu_ns": 6692890,
+            "wall_ns": 7098664,
+            "bytes_in": 18590,
+            "bytes_out": 0,
+            "count": 11
+          },
+          "TOOL_COMPUTE": {
+            "cpu_ns": 14367558,
+            "wall_ns": 15492882,
+            "bytes_in": 410,
+            "bytes_out": 0,
+            "count": 4
+          },
+          "SERIALIZATION": {
+            "cpu_ns": 151582,
+            "wall_ns": 161311,
+            "bytes_in": 0,
+            "bytes_out": 11231,
+            "count": 5
+          },
+          "FRAMEWORK": {
+            "cpu_ns": 20039780,
+            "wall_ns": 21303795,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 6
+          },
+          "ORCH_DISPATCH": {
+            "cpu_ns": 19740681,
+            "wall_ns": 30430097929,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 10
+          },
+          "HTTP_CLIENT": {
+            "cpu_ns": 234681,
+            "wall_ns": 313355244,
+            "bytes_in": 137,
+            "bytes_out": 39,
+            "count": 3
+          },
+          "THREADPOOL": {
+            "cpu_ns": 15601633,
+            "wall_ns": 16608315,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "RESIDUAL_UNATTRIBUTED": {
+            "cpu_ns": 3,
+            "wall_ns": 3,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          }
+        },
+        "per_session": [
+          {
+            "session_id": "agent_0",
+            "task_id": "CH-02",
+            "turns": 11,
+            "plan_len": 6,
+            "wall_s": 36.60525758700004,
+            "thread_cpu_ns": 95979612,
+            "process_cpu_ns": 95979612,
+            "instrumented_cpu_ns": 95979612,
+            "reconcile_cpu_ns": 3,
+            "orch_measured_cpu_ns": 38891485,
+            "orch_reconcile_cpu_ns": 0,
+            "residual_unattributed_cpu_ns": 3,
+            "parallel_cpu_trim_ns": 6193005,
+            "tool_call_counts": {
+              "code_exec": 3,
+              "search": 1,
+              "calculator": 1
+            },
+            "tool_call_sequence": [
+              {
+                "tool": "code_exec",
+                "query": "{\"stdout\": \"4321.94\", \"exit_code\": 0, \"code_bytes\": 122, \"fallback\": false, \"query\": \"\\nbalance = 1000.0\\nrate = 0.05\\nfor year in range(30):\\n    balance = balance * (1 + rate)\\nresult = int(balance * 100) / 100\\n\", \"padding\": \"on budget after small secon",
+                "llm_step": 0
+              },
+              {
+                "tool": "code_exec",
+                "query": "{\"stdout\": \"1600\", \"exit_code\": 0, \"code_bytes\": 179, \"fallback\": false, \"query\": \"\\ntext = (\\\"the quick brown fox jumps over the lazy dog and runs away \\\" * 800).split()\\ncounts = {}\\nfor w in text:\\n    counts[w] = counts.get(w, 0) + 1\\nresult = max(coun",
+                "llm_step": 2
+              },
+              {
+                "tool": "code_exec",
+                "query": "{\"stdout\": \"49994\", \"exit_code\": 0, \"code_bytes\": 92, \"fallback\": false, \"query\": \"\\nxs = [(i * 2654435761) % 100003 for i in range(30000)]\\nxs.sort()\\nresult = xs[len(xs) // 2]\\n\", \"padding\": \"travel garden for at late quickly value late summary light ene",
+                "llm_step": 4
+              },
+              {
+                "tool": "search",
+                "query": "{\"query\": \"bank interest save\", \"snippets\": [\"... bank interest save ... excerpt 9892 ...\", \"... bank interest save ... excerpt 9409 ...\", \"... bank interest save ... excerpt 5799 ...\", \"... bank interest save ... excerpt 8614 ...\", \"... bank interest save",
+                "llm_step": 6
+              },
+              {
+                "tool": "calculator",
+                "query": "{\"expression\": \"1000 * 1.05 ** 30\", \"engine\": \"sympy\", \"query\": \"1000 * 1.05 ** 30\", \"value\": 4321.942375150667, \"padding\": \"paper cloth water value result slowly first rarely after step market water a a under slowly about third of between around travel qu",
+                "llm_step": 8
+              }
+            ],
+            "turn_boundaries_s": [
+              5.809579,
+              5.818141,
+              20.61709,
+              20.626672,
+              22.844485,
+              22.861921,
+              25.821449,
+              26.141407,
+              32.674817,
+              32.681914,
+              36.604187
+            ],
+            "turn_transition_ms": [
+              5.368186,
+              3.954219,
+              4.177246,
+              3.595498,
+              2.806917
+            ],
+            "backend": "scripted",
+            "replay": false,
+            "provenance": {
+              "measured": 95979609,
+              "step_inferred": 0,
+              "residual": 3
+            },
+            "search_locality": "remote",
+            "retrieve_locality": "local"
+          }
+        ],
+        "per_session_category": {
+          "agent_0": {
+            "ORCH_SETUP": {
+              "cpu_ns": 19150804,
+              "wall_ns": 5808799415,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 6692890,
+              "wall_ns": 7098664,
+              "bytes_in": 18590,
+              "bytes_out": 0,
+              "count": 11
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 14367558,
+              "wall_ns": 15492882,
+              "bytes_in": 410,
+              "bytes_out": 0,
+              "count": 4
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 151582,
+              "wall_ns": 161311,
+              "bytes_in": 0,
+              "bytes_out": 11231,
+              "count": 5
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 20039780,
+              "wall_ns": 21303795,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 6
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 19740681,
+              "wall_ns": 30430097929,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 10
+            },
+            "HTTP_CLIENT": {
+              "cpu_ns": 234681,
+              "wall_ns": 313355244,
+              "bytes_in": 137,
+              "bytes_out": 39,
+              "count": 3
+            },
+            "THREADPOOL": {
+              "cpu_ns": 15601633,
+              "wall_ns": 16608315,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 3,
+              "wall_ns": 3,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          }
+        },
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "totals": {
+          "thread_cpu_ns": 95979612,
+          "wall_ns": 36613565189,
+          "instrumented_cpu_ns": 95979612
+        },
+        "os_times_user_sys": {
+          "user": 0.08999999999999986,
+          "system": 0.020000000000000018
+        },
+        "timeline": [],
+        "provenance_totals": {
+          "measured": 95979609,
+          "step_inferred": 0,
+          "residual": 3
+        },
+        "provenance_detail": {
+          "ORCH_SETUP|agent_0|locality_ablation|measured": 19150804,
+          "TOKENIZATION|agent_0|locality_ablation|measured": 6692890,
+          "TOOL_COMPUTE|agent_0|locality_ablation|measured": 14367558,
+          "SERIALIZATION|agent_0|locality_ablation|measured": 151582,
+          "FRAMEWORK|agent_0|locality_ablation|measured": 20039780,
+          "ORCH_DISPATCH|agent_0|locality_ablation|measured": 19740681,
+          "HTTP_CLIENT|agent_0|locality_ablation|measured": 234681,
+          "THREADPOOL|agent_0|locality_ablation|measured": 15601633,
+          "RESIDUAL_UNATTRIBUTED|agent_0|locality_ablation|residual": 3
+        }
+      },
+      "per_task": {
+        "CH-02": {
+          "categories": {
+            "ORCH_SETUP": {
+              "cpu_ns": 19150804,
+              "wall_ns": 5808799415,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 6692890,
+              "wall_ns": 7098664,
+              "bytes_in": 18590,
+              "bytes_out": 0,
+              "count": 11
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 14367558,
+              "wall_ns": 15492882,
+              "bytes_in": 410,
+              "bytes_out": 0,
+              "count": 4
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 151582,
+              "wall_ns": 161311,
+              "bytes_in": 0,
+              "bytes_out": 11231,
+              "count": 5
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 20039780,
+              "wall_ns": 21303795,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 6
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 19740681,
+              "wall_ns": 30430097929,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 10
+            },
+            "HTTP_CLIENT": {
+              "cpu_ns": 234681,
+              "wall_ns": 313355244,
+              "bytes_in": 137,
+              "bytes_out": 39,
+              "count": 3
+            },
+            "THREADPOOL": {
+              "cpu_ns": 15601633,
+              "wall_ns": 16608315,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 3,
+              "wall_ns": 3,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          },
+          "sessions": [
+            "agent_0"
+          ],
+          "instrumented_cpu_ns": 95979612,
+          "amenable_strict_ns": 65775737,
+          "amenable_broad_ns": 81612051,
+          "amenable_strict_share": 0.685309469681957,
+          "amenable_broad_share": 0.8503061150111755
+        }
+      },
+      "per_task_wall_cpu": {
+        "per_task": {
+          "CH-02": {
+            "session_id": "agent_0",
+            "session_wall_s": 36.60525758700004,
+            "llm_io_wait_s": 0.0,
+            "remote_tool_io_wait_s": 0.313355244,
+            "non_llm_wall_s": 36.29190234300004,
+            "host_cpu_ms": 95.979612,
+            "llm_io_pct_of_session_wall": 0.0,
+            "remote_tool_io_pct_of_session_wall": 0.8560388989347932,
+            "host_cpu_pct_of_session_wall": 0.2622017117947727,
+            "tool_cpu_ms": 14.367558,
+            "harness_cpu_ms": 45.970638,
+            "cpu_by_category_ms": {
+              "ORCH_SETUP": 19.150804,
+              "TOKENIZATION": 6.69289,
+              "TOOL_COMPUTE": 14.367558,
+              "SERIALIZATION": 0.151582,
+              "FRAMEWORK": 20.03978,
+              "ORCH_DISPATCH": 19.740681,
+              "HTTP_CLIENT": 0.234681,
+              "THREADPOOL": 15.601633,
+              "RESIDUAL_UNATTRIBUTED": 3e-06
+            },
+            "tool_call_counts": {
+              "code_exec": 3,
+              "search": 1,
+              "calculator": 1
+            }
+          }
+        },
+        "totals": {
+          "session_wall_s": 36.60525758700004,
+          "llm_io_wait_s": 0.0,
+          "remote_tool_io_wait_s": 0.313355244,
+          "host_cpu_ms": 95.979612,
+          "llm_io_pct_of_session_wall": 0.0,
+          "remote_tool_io_pct_of_session_wall": 0.8560388989347932,
+          "host_cpu_pct_of_session_wall": 0.2622017117947727
+        }
+      },
+      "category_averages": {
+        "overall": {
+          "task_count": 1,
+          "tasks": [
+            "CH-02"
+          ],
+          "mean_instrumented_cpu_ms": 95.979612,
+          "mean_session_wall_s": 36.60525758700004,
+          "mean_amenable_strict_share": 0.685309469681957,
+          "mean_amenable_broad_share": 0.8503061150111755,
+          "mean_wall_frac_sum_partition": 0.8410984457034458,
+          "categories": {
+            "FRAMEWORK": {
+              "mean_cpu_ms": 20.03978,
+              "mean_cpu_share": 0.20879205054506783,
+              "mean_wall_ms": 21.303795,
+              "mean_wall_frac": 0.0005819872992115158,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "HTTP_CLIENT": {
+              "mean_cpu_ms": 0.234681,
+              "mean_cpu_share": 0.0024451130308799332,
+              "mean_wall_ms": 313.355244,
+              "mean_wall_frac": 0.008560388989347932,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_DISPATCH": {
+              "mean_cpu_ms": 19.740681,
+              "mean_cpu_share": 0.20567577414253352,
+              "mean_wall_ms": 30430.097929,
+              "mean_wall_frac": 0.8313040239281616,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_SETUP": {
+              "mean_cpu_ms": 19.150804,
+              "mean_cpu_share": 0.19952991683275403,
+              "mean_wall_ms": 5808.799415,
+              "mean_wall_frac": null,
+              "in_wall_partition": false,
+              "wall_concurrent": false
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "mean_cpu_ms": 3e-06,
+              "mean_cpu_share": 3.125663812852254e-08,
+              "mean_wall_ms": 3e-06,
+              "mean_wall_frac": 8.19554402224837e-11,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "SERIALIZATION": {
+              "mean_cpu_ms": 0.151582,
+              "mean_cpu_share": 0.0015793145735992348,
+              "mean_wall_ms": 0.161311,
+              "mean_wall_frac": 4.406771339243023e-06,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "THREADPOOL": {
+              "mean_cpu_ms": 15.601633,
+              "mean_cpu_share": 0.16255153229833852,
+              "mean_wall_ms": 16.608315,
+              "mean_wall_frac": 0.00045371392239289314,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOKENIZATION": {
+              "mean_cpu_ms": 6.69289,
+              "mean_cpu_share": 0.06973241358800242,
+              "mean_wall_ms": 7.098664,
+              "mean_wall_frac": 0.0001939247110371657,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOOL_COMPUTE": {
+              "mean_cpu_ms": 14.367558,
+              "mean_cpu_share": 0.14969385373218638,
+              "mean_wall_ms": 15.492882,
+              "mean_wall_frac": 0.0004232419882083313,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            }
+          }
+        },
+        "by_archetype": {
+          "CH": {
+            "label": "code_heavy",
+            "task_count": 1,
+            "tasks": [
+              "CH-02"
+            ],
+            "mean_instrumented_cpu_ms": 95.979612,
+            "mean_session_wall_s": 36.60525758700004,
+            "mean_amenable_strict_share": 0.685309469681957,
+            "mean_amenable_broad_share": 0.8503061150111755,
+            "mean_wall_frac_sum_partition": 0.8410984457034458,
+            "categories": {
+              "FRAMEWORK": {
+                "mean_cpu_ms": 20.03978,
+                "mean_cpu_share": 0.20879205054506783,
+                "mean_wall_ms": 21.303795,
+                "mean_wall_frac": 0.0005819872992115158,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "HTTP_CLIENT": {
+                "mean_cpu_ms": 0.234681,
+                "mean_cpu_share": 0.0024451130308799332,
+                "mean_wall_ms": 313.355244,
+                "mean_wall_frac": 0.008560388989347932,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_DISPATCH": {
+                "mean_cpu_ms": 19.740681,
+                "mean_cpu_share": 0.20567577414253352,
+                "mean_wall_ms": 30430.097929,
+                "mean_wall_frac": 0.8313040239281616,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_SETUP": {
+                "mean_cpu_ms": 19.150804,
+                "mean_cpu_share": 0.19952991683275403,
+                "mean_wall_ms": 5808.799415,
+                "mean_wall_frac": null,
+                "in_wall_partition": false,
+                "wall_concurrent": false
+              },
+              "RESIDUAL_UNATTRIBUTED": {
+                "mean_cpu_ms": 3e-06,
+                "mean_cpu_share": 3.125663812852254e-08,
+                "mean_wall_ms": 3e-06,
+                "mean_wall_frac": 8.19554402224837e-11,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "SERIALIZATION": {
+                "mean_cpu_ms": 0.151582,
+                "mean_cpu_share": 0.0015793145735992348,
+                "mean_wall_ms": 0.161311,
+                "mean_wall_frac": 4.406771339243023e-06,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "THREADPOOL": {
+                "mean_cpu_ms": 15.601633,
+                "mean_cpu_share": 0.16255153229833852,
+                "mean_wall_ms": 16.608315,
+                "mean_wall_frac": 0.00045371392239289314,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOKENIZATION": {
+                "mean_cpu_ms": 6.69289,
+                "mean_cpu_share": 0.06973241358800242,
+                "mean_wall_ms": 7.098664,
+                "mean_wall_frac": 0.0001939247110371657,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOOL_COMPUTE": {
+                "mean_cpu_ms": 14.367558,
+                "mean_cpu_share": 0.14969385373218638,
+                "mean_wall_ms": 15.492882,
+                "mean_wall_frac": 0.0004232419882083313,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              }
+            }
+          }
+        },
+        "wall_diagnostics": {
+          "per_task": {
+            "CH-02": {
+              "session_wall_s": 36.60525758700004,
+              "total_category_wall_s": 36.612917558,
+              "coverage_all_categories": 1.0002092587651321,
+              "coverage_partition_categories": 0.8410984457034467,
+              "concurrent_category_wall_s": 0.015492882
+            }
+          }
+        }
+      },
+      "behavior_buckets": {
+        "session_meta": {
+          "CH-02": {
+            "behavior_bucket": "B2_mixed_tools",
+            "behavior_label": "search plus code and/or retrieve",
+            "task_label": "CH",
+            "turns": 11,
+            "tool_call_counts": {
+              "code_exec": 3,
+              "search": 1,
+              "calculator": 1
+            },
+            "host_cpu_ms": 95.979612,
+            "above_cpu_floor": false
+          }
+        },
+        "buckets": {
+          "B2_mixed_tools": {
+            "label": "search plus code and/or retrieve",
+            "tasks": [
+              "CH-02"
+            ],
+            "task_labels": [
+              "CH"
+            ],
+            "mean_host_cpu_ms": 95.979612,
+            "mean_amenable_strict": 0.685309469681957,
+            "mean_amenable_broad": 0.8503061150111755
+          }
+        },
+        "cpu_floor_ms": 200.0,
+        "note": "Buckets are assigned from realized tool calls and turn count, not from task archetype labels. Task-label tables are prompt-intent only."
+      },
+      "timer_overhead_ns_per_pair": 9012.76785,
+      "task_assignments": [
+        {
+          "task_id": "CH-02",
+          "profile": "code_heavy",
+          "goal": "If I save 1000 dollars at 5 percent interest for 30 years, how much do I have? Also check a word-frequency count and a median.",
+          "turns": [
+            "code_exec <- balance = 1000.0 rate = 0.05 for year in range(30):     balance = balance * (1 + rate) result = int(",
+            "code_exec <- text = (\"the quick brown fox jumps over the lazy dog and runs away \" * 800).split() counts = {} for ",
+            "code_exec <- xs = [(i * 2654435761) % 100003 for i in range(30000)] xs.sort() result = xs[len(xs) // 2]",
+            "search <- bank interest save",
+            "calculator <- 1000 * 1.05 ** 30",
+            "reasoning only"
+          ]
+        }
+      ],
+      "category_regions_override": {
+        "ORCH_SETUP": "REAL AGENT MODE: LangGraph first-step CPU residual (framework graph/session construction), the Phase 0 setup definition",
+        "ORCH_DISPATCH": "REAL AGENT MODE: LangGraph per-step CPU residual between stream events minus tagged tool CPU (completion handling, channel updates, handoff), the Phase 0 steady definition",
+        "PROMPT_ASSEMBLY": "REAL AGENT MODE: inside the framework, not separable; included in the ORCH buckets",
+        "CONTEXT_MGMT": "REAL AGENT MODE: inside the framework (LangGraph state channels), not separable; included in the ORCH buckets",
+        "HTTP_CLIENT": "OpenAI backend: LangChain callback wraps each LLM call (request build, response parse; network wait costs ~zero thread CPU). Remote search: mock search round-trip wall (I/O wait) also in HTTP_CLIENT.",
+        "LOGGING": "REAL AGENT MODE: not separately instrumented; inside ORCH buckets",
+        "TOOL_COMPUTE": "Local tool bodies only (code_exec, retrieve, calculator). Search is remote: HTTP envelope + I/O wait, not TOOL_COMPUTE."
+      },
+      "invariant": {
+        "total_thread_cpu_ns": 95979612,
+        "instrumented_cpu_ns": 95979612,
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "limit": 0.15,
+        "pass": true
+      },
+      "batch_attribution": {
+        "pooled_tool_compute_pct": 14.969385373218637,
+        "pooled_orch_pct": 40.52056909752876,
+        "pooled_orch_measured_pct": 40.52056909752876,
+        "pooled_orch_reconcile_pct": 0.0,
+        "pooled_residual_unattributed_pct": 3.1256638128522545e-06,
+        "pooled_measured_pct": 99.99999687433619,
+        "pooled_step_inferred_pct": 0.0,
+        "pooled_residual_provenance_pct": 3.1256638128522545e-06,
+        "pooled_harness_apu_pct": 47.65174191368892,
+        "pooled_harness_strict_pct": 47.65174191368892,
+        "pooled_harness_broad_pct": 85.03061150111755,
+        "pooled_client_http_pct": 0.0,
+        "pooled_client_parse_pct": 0.0,
+        "pooled_framework_pct": 20.879205054506784,
+        "pooled_threadpool_pct": 16.25515322983385,
+        "pooled_event_loop_pct": 0.0,
+        "batch_host_cpu_ms": 95.979612,
+        "orch_measured_pct_of_orch": 100.0,
+        "orch_reconcile_pct_of_orch": 0.0,
+        "harness_strict_definition": "harness_strict (ORCH_SETUP+ORCH_DISPATCH+TOKENIZATION+SERIALIZATION)",
+        "harness_broad_definition": "harness_broad (strict + HTTP_CLIENT + PROMPT_ASSEMBLY + CONTEXT_MGMT + LOGGING)",
+        "execution_note": "workers=1; concurrency=1 sessions"
+      },
+      "audit": {
+        "pass": true,
+        "publishable_ok": true,
+        "violations": [],
+        "warnings": [],
+        "platform": "linux",
+        "windows_tick_ms": null,
+        "min_quotable_session_cpu_ms": 50.0,
+        "n_seeds": 1,
+        "attribution_summary": {
+          "orch_measured_pct_of_host": 40.52056909752876,
+          "orch_reconcile_pct_of_host": 0.0,
+          "orch_reconcile_pct_of_orch": 0.0
+        }
+      }
+    },
+    {
+      "experiment": "real_agent_breakdown",
+      "result_validity": "debug_only",
+      "generated_utc": "2026-07-09T15:19:02.460026+00:00",
+      "setup_ref": {
+        "setup_digest": "26ea2d5f0707a651",
+        "task_suite_digest": "a88a9e1058964219",
+        "cpu_model": "Intel(R) Core(TM) Ultra 5 325"
+      },
+      "config": {
+        "profile": "mixed",
+        "payload_profile": "locality_ablation",
+        "search_locality": "remote",
+        "retrieve_locality": "local",
+        "seed": 2,
+        "sessions": 1,
+        "workers": 1,
+        "level": 1,
+        "sampled_task_ids": [
+          "RH-02"
+        ],
+        "task_sampling": "with_replacement (14-task main pool, rng sweep-{level}-{seed})",
+        "mode": "threads/scripted",
+        "llm_median_scale": 2.2222,
+        "instr_version": 3,
+        "instr_mode": "throttle"
+      },
+      "batch_wall_s": 45.888438479,
+      "sysmon": {
+        "status": "ok",
+        "interval_s": 1.0,
+        "n_samples": 45,
+        "samples": [
+          {
+            "t_s": 1.002,
+            "cpu_pct": 4.9
+          },
+          {
+            "t_s": 2.002,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 3.003,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 4.004,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 5.004,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 6.005,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 7.006,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 8.006,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 9.007,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 10.008,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 11.008,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 12.012,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 13.013,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 14.013,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 15.03,
+            "cpu_pct": 0.6
+          },
+          {
+            "t_s": 16.031,
+            "cpu_pct": 8.2
+          },
+          {
+            "t_s": 17.031,
+            "cpu_pct": 7.8
+          },
+          {
+            "t_s": 18.032,
+            "cpu_pct": 8.2
+          },
+          {
+            "t_s": 19.032,
+            "cpu_pct": 7.7
+          },
+          {
+            "t_s": 20.033,
+            "cpu_pct": 7.9
+          },
+          {
+            "t_s": 21.034,
+            "cpu_pct": 9.1
+          },
+          {
+            "t_s": 22.034,
+            "cpu_pct": 7.7
+          },
+          {
+            "t_s": 23.035,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 24.036,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 25.037,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 26.037,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 27.038,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 28.04,
+            "cpu_pct": 0.2
+          },
+          {
+            "t_s": 29.041,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 30.042,
+            "cpu_pct": 0.5
+          },
+          {
+            "t_s": 31.043,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 32.043,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 33.044,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 34.045,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 35.046,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 36.047,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 37.048,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 38.049,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 39.049,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 40.05,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 41.05,
+            "cpu_pct": 0.3
+          },
+          {
+            "t_s": 42.051,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 43.052,
+            "cpu_pct": 0.4
+          },
+          {
+            "t_s": 44.053,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 45.054,
+            "cpu_pct": 0.1
+          }
+        ],
+        "cpu_pct_median": 0.1,
+        "cpu_pct_max": 9.1,
+        "ctx_switches": 43987,
+        "loadavg_start": [
+          0.234,
+          0.473,
+          0.267
+        ],
+        "loadavg_end": [
+          0.162,
+          0.42,
+          0.259
+        ]
+      },
+      "run": {
+        "env": {},
+        "config": {
+          "concurrency": 1,
+          "profile": "mixed",
+          "payload_profile": "locality_ablation",
+          "search_locality": "remote",
+          "retrieve_locality": "local",
+          "seed": 2,
+          "mode": "threads",
+          "backend": "scripted",
+          "llm_median_scale": 2.2222,
+          "workers": 1,
+          "total_cpu_basis": "process_time_all_threads",
+          "batch_process_cpu_ns": 990711432,
+          "session_process_cpu_sum_ns": 973015238,
+          "batch_reconcile_ns": 0,
+          "session_reconcile": true,
+          "worker_thread_cpu_ns": 75270326,
+          "instr_version": 3,
+          "instr_mode": "throttle",
+          "task_sampling": "explicit_task_ids",
+          "task_ids": [
+            "RH-02"
+          ]
+        },
+        "per_category": {
+          "GC": {
+            "cpu_ns": 6957,
+            "wall_ns": 6957,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "ORCH_SETUP": {
+            "cpu_ns": 16591154,
+            "wall_ns": 14836047751,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "TOKENIZATION": {
+            "cpu_ns": 8267866,
+            "wall_ns": 8230573,
+            "bytes_in": 24346,
+            "bytes_out": 0,
+            "count": 15
+          },
+          "TOOL_COMPUTE": {
+            "cpu_ns": 810255359,
+            "wall_ns": 6854015065,
+            "bytes_in": 271,
+            "bytes_out": 0,
+            "count": 7
+          },
+          "SERIALIZATION": {
+            "cpu_ns": 258819,
+            "wall_ns": 259762,
+            "bytes_in": 0,
+            "bytes_out": 15357,
+            "count": 7
+          },
+          "FRAMEWORK": {
+            "cpu_ns": 78105362,
+            "wall_ns": 434959369,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 8
+          },
+          "ORCH_DISPATCH": {
+            "cpu_ns": 30675928,
+            "wall_ns": 23728236609,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 14
+          },
+          "THREADPOOL": {
+            "cpu_ns": 25313340,
+            "wall_ns": 25313340,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "RESIDUAL_UNATTRIBUTED": {
+            "cpu_ns": 3540453,
+            "wall_ns": 3540453,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          }
+        },
+        "per_session": [
+          {
+            "session_id": "agent_0",
+            "task_id": "RH-02",
+            "turns": 15,
+            "plan_len": 8,
+            "wall_s": 45.876083068000014,
+            "thread_cpu_ns": 973015238,
+            "process_cpu_ns": 973015238,
+            "instrumented_cpu_ns": 973015238,
+            "reconcile_cpu_ns": 3540453,
+            "orch_measured_cpu_ns": 47267082,
+            "orch_reconcile_cpu_ns": 0,
+            "residual_unattributed_cpu_ns": 3540453,
+            "parallel_cpu_trim_ns": 0,
+            "tool_call_counts": {
+              "retrieve": 6,
+              "calculator": 1
+            },
+            "tool_call_sequence": [
+              {
+                "tool": "retrieve",
+                "query": "{\"query\": \"how to bake bread with flour and butter\", \"chunks\": [{\"id\": 99416, \"score\": 0.23358656466007233, \"text\": \"chunk_99416\"}, {\"id\": 80422, \"score\": 0.2049875557422638, \"text\": \"chunk_80422\"}, {\"id\": 53287, \"score\": 0.20419242978096008, \"text\": \"chun",
+                "llm_step": 0
+              },
+              {
+                "tool": "retrieve",
+                "query": "{\"query\": \"what temperature should the oven be for baking\", \"chunks\": [{\"id\": 57415, \"score\": 0.24433991312980652, \"text\": \"chunk_57415\"}, {\"id\": 52356, \"score\": 0.20391938090324402, \"text\": \"chunk_52356\"}, {\"id\": 13164, \"score\": 0.1963607668876648, \"text\"",
+                "llm_step": 2
+              },
+              {
+                "tool": "retrieve",
+                "query": "{\"query\": \"how much sugar and salt goes in a recipe\", \"chunks\": [{\"id\": 74693, \"score\": 0.2140953093767166, \"text\": \"chunk_74693\"}, {\"id\": 41702, \"score\": 0.20925256609916687, \"text\": \"chunk_41702\"}, {\"id\": 25515, \"score\": 0.20368345081806183, \"text\": \"chu",
+                "llm_step": 4
+              },
+              {
+                "tool": "calculator",
+                "query": "{\"expression\": \"350 / 2 + 25\", \"engine\": \"sympy\", \"query\": \"350 / 2 + 25\", \"value\": 200.0, \"padding\": \"summary market with garden answer previous large second an to light together answer around about third final item note energy step after detail of paper ",
+                "llm_step": 6
+              },
+              {
+                "tool": "retrieve",
+                "query": "{\"query\": \"difference between baking with butter and oil\", \"chunks\": [{\"id\": 66063, \"score\": 0.20825320482254028, \"text\": \"chunk_66063\"}, {\"id\": 53941, \"score\": 0.20788225531578064, \"text\": \"chunk_53941\"}, {\"id\": 23025, \"score\": 0.20750735700130463, \"text\"",
+                "llm_step": 8
+              },
+              {
+                "tool": "retrieve",
+                "query": "{\"query\": \"how long should bread rest before cutting\", \"chunks\": [{\"id\": 71065, \"score\": 0.21553534269332886, \"text\": \"chunk_71065\"}, {\"id\": 60132, \"score\": 0.21522817015647888, \"text\": \"chunk_60132\"}, {\"id\": 98268, \"score\": 0.2092137187719345, \"text\": \"ch",
+                "llm_step": 10
+              },
+              {
+                "tool": "retrieve",
+                "query": "{\"query\": \"simple dinner recipes with vegetables and cheese\", \"chunks\": [{\"id\": 95787, \"score\": 0.20958951115608215, \"text\": \"chunk_95787\"}, {\"id\": 45078, \"score\": 0.20585885643959045, \"text\": \"chunk_45078\"}, {\"id\": 45310, \"score\": 0.20575609803199768, \"te",
+                "llm_step": 12
+              }
+            ],
+            "turn_boundaries_s": [
+              14.836894,
+              22.005648,
+              24.223785,
+              24.241969,
+              27.201222,
+              27.25285,
+              33.786812,
+              33.796128,
+              37.720546,
+              37.73866,
+              40.973466,
+              40.996207,
+              42.087292,
+              42.106223,
+              45.875396
+            ],
+            "turn_transition_ms": [
+              6.689428,
+              3.885057,
+              3.773876,
+              5.621886,
+              4.326156,
+              2.95133,
+              4.38773
+            ],
+            "backend": "scripted",
+            "replay": false,
+            "provenance": {
+              "measured": 969474785,
+              "step_inferred": 0,
+              "residual": 3540453
+            },
+            "search_locality": "remote",
+            "retrieve_locality": "local"
+          }
+        ],
+        "per_session_category": {
+          "agent_0": {
+            "GC": {
+              "cpu_ns": 6957,
+              "wall_ns": 6957,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "ORCH_SETUP": {
+              "cpu_ns": 16591154,
+              "wall_ns": 14836047751,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 8267866,
+              "wall_ns": 8230573,
+              "bytes_in": 24346,
+              "bytes_out": 0,
+              "count": 15
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 810255359,
+              "wall_ns": 6854015065,
+              "bytes_in": 271,
+              "bytes_out": 0,
+              "count": 7
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 258819,
+              "wall_ns": 259762,
+              "bytes_in": 0,
+              "bytes_out": 15357,
+              "count": 7
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 78105362,
+              "wall_ns": 434959369,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 8
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 30675928,
+              "wall_ns": 23728236609,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 14
+            },
+            "THREADPOOL": {
+              "cpu_ns": 25313340,
+              "wall_ns": 25313340,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 3540453,
+              "wall_ns": 3540453,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          }
+        },
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "totals": {
+          "thread_cpu_ns": 973015238,
+          "wall_ns": 45883692099,
+          "instrumented_cpu_ns": 973015238
+        },
+        "os_times_user_sys": {
+          "user": 0.2600000000000007,
+          "system": 0.73
+        },
+        "timeline": [],
+        "provenance_totals": {
+          "measured": 969474785,
+          "step_inferred": 0,
+          "residual": 3540453
+        },
+        "provenance_detail": {
+          "GC|agent_0|locality_ablation|measured": 6957,
+          "ORCH_SETUP|agent_0|locality_ablation|measured": 16591154,
+          "TOKENIZATION|agent_0|locality_ablation|measured": 8267866,
+          "TOOL_COMPUTE|agent_0|locality_ablation|measured": 810255359,
+          "SERIALIZATION|agent_0|locality_ablation|measured": 258819,
+          "FRAMEWORK|agent_0|locality_ablation|measured": 78105362,
+          "ORCH_DISPATCH|agent_0|locality_ablation|measured": 30675928,
+          "THREADPOOL|agent_0|locality_ablation|measured": 25313340,
+          "RESIDUAL_UNATTRIBUTED|agent_0|locality_ablation|residual": 3540453
+        }
+      },
+      "per_task": {
+        "RH-02": {
+          "categories": {
+            "GC": {
+              "cpu_ns": 6957,
+              "wall_ns": 6957,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "ORCH_SETUP": {
+              "cpu_ns": 16591154,
+              "wall_ns": 14836047751,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 8267866,
+              "wall_ns": 8230573,
+              "bytes_in": 24346,
+              "bytes_out": 0,
+              "count": 15
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 810255359,
+              "wall_ns": 6854015065,
+              "bytes_in": 271,
+              "bytes_out": 0,
+              "count": 7
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 258819,
+              "wall_ns": 259762,
+              "bytes_in": 0,
+              "bytes_out": 15357,
+              "count": 7
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 78105362,
+              "wall_ns": 434959369,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 8
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 30675928,
+              "wall_ns": 23728236609,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 14
+            },
+            "THREADPOOL": {
+              "cpu_ns": 25313340,
+              "wall_ns": 25313340,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 3540453,
+              "wall_ns": 3540453,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          },
+          "sessions": [
+            "agent_0"
+          ],
+          "instrumented_cpu_ns": 973015238,
+          "amenable_strict_ns": 133899129,
+          "amenable_broad_ns": 159212469,
+          "amenable_strict_share": 0.13761257148986192,
+          "amenable_broad_share": 0.1636279297406029
+        }
+      },
+      "per_task_wall_cpu": {
+        "per_task": {
+          "RH-02": {
+            "session_id": "agent_0",
+            "session_wall_s": 45.876083068000014,
+            "llm_io_wait_s": 0.0,
+            "remote_tool_io_wait_s": 0.0,
+            "non_llm_wall_s": 45.876083068000014,
+            "host_cpu_ms": 973.015238,
+            "llm_io_pct_of_session_wall": 0.0,
+            "remote_tool_io_pct_of_session_wall": 0.0,
+            "host_cpu_pct_of_session_wall": 2.120964068701646,
+            "tool_cpu_ms": 810.255359,
+            "harness_cpu_ms": 55.800724,
+            "cpu_by_category_ms": {
+              "GC": 0.006957,
+              "ORCH_SETUP": 16.591154,
+              "TOKENIZATION": 8.267866,
+              "TOOL_COMPUTE": 810.255359,
+              "SERIALIZATION": 0.258819,
+              "FRAMEWORK": 78.105362,
+              "ORCH_DISPATCH": 30.675928,
+              "THREADPOOL": 25.31334,
+              "RESIDUAL_UNATTRIBUTED": 3.540453
+            },
+            "tool_call_counts": {
+              "retrieve": 6,
+              "calculator": 1
+            }
+          }
+        },
+        "totals": {
+          "session_wall_s": 45.876083068000014,
+          "llm_io_wait_s": 0.0,
+          "remote_tool_io_wait_s": 0.0,
+          "host_cpu_ms": 973.015238,
+          "llm_io_pct_of_session_wall": 0.0,
+          "remote_tool_io_pct_of_session_wall": 0.0,
+          "host_cpu_pct_of_session_wall": 2.120964068701646
+        }
+      },
+      "category_averages": {
+        "overall": {
+          "task_count": 1,
+          "tasks": [
+            "RH-02"
+          ],
+          "mean_instrumented_cpu_ms": 973.015238,
+          "mean_session_wall_s": 45.876083068000014,
+          "mean_amenable_strict_share": 0.13761257148986192,
+          "mean_amenable_broad_share": 0.1636279297406029,
+          "mean_wall_frac_sum_partition": 0.5275197551222638,
+          "categories": {
+            "FRAMEWORK": {
+              "mean_cpu_ms": 78.105362,
+              "mean_cpu_share": 0.0802714684721104,
+              "mean_wall_ms": 434.959369,
+              "mean_wall_frac": 0.009481179296743353,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "GC": {
+              "mean_cpu_ms": 0.006957,
+              "mean_cpu_share": 7.1499394133846034e-06,
+              "mean_wall_ms": 0.006957,
+              "mean_wall_frac": 1.5164764589182468e-07,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            },
+            "ORCH_DISPATCH": {
+              "mean_cpu_ms": 30.675928,
+              "mean_cpu_share": 0.03152666762244478,
+              "mean_wall_ms": 23728.236609,
+              "mean_wall_frac": 0.5172245541065205,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_SETUP": {
+              "mean_cpu_ms": 16.591154,
+              "mean_cpu_share": 0.017051278697446257,
+              "mean_wall_ms": 14836.047751,
+              "mean_wall_frac": null,
+              "in_wall_partition": false,
+              "wall_concurrent": false
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "mean_cpu_ms": 3.540453,
+              "mean_cpu_share": 0.0036386408575443093,
+              "mean_wall_ms": 3.540453,
+              "mean_wall_frac": 7.717426517761224e-05,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "SERIALIZATION": {
+              "mean_cpu_ms": 0.258819,
+              "mean_cpu_share": 0.00026599686201420004,
+              "mean_wall_ms": 0.259762,
+              "mean_wall_frac": 5.662253240211609e-06,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "THREADPOOL": {
+              "mean_cpu_ms": 25.31334,
+              "mean_cpu_share": 0.026015358250740982,
+              "mean_wall_ms": 25.31334,
+              "mean_wall_frac": 0.0005517764008422253,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOKENIZATION": {
+              "mean_cpu_ms": 8.267866,
+              "mean_cpu_share": 0.008497159835846271,
+              "mean_wall_ms": 8.230573,
+              "mean_wall_frac": 0.00017940879973994727,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOOL_COMPUTE": {
+              "mean_cpu_ms": 810.255359,
+              "mean_cpu_share": 0.8327262794624394,
+              "mean_wall_ms": 6854.015065,
+              "mean_wall_frac": 0.14940279567548537,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            }
+          }
+        },
+        "by_archetype": {
+          "RH": {
+            "label": "rag_heavy",
+            "task_count": 1,
+            "tasks": [
+              "RH-02"
+            ],
+            "mean_instrumented_cpu_ms": 973.015238,
+            "mean_session_wall_s": 45.876083068000014,
+            "mean_amenable_strict_share": 0.13761257148986192,
+            "mean_amenable_broad_share": 0.1636279297406029,
+            "mean_wall_frac_sum_partition": 0.5275197551222638,
+            "categories": {
+              "FRAMEWORK": {
+                "mean_cpu_ms": 78.105362,
+                "mean_cpu_share": 0.0802714684721104,
+                "mean_wall_ms": 434.959369,
+                "mean_wall_frac": 0.009481179296743353,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "GC": {
+                "mean_cpu_ms": 0.006957,
+                "mean_cpu_share": 7.1499394133846034e-06,
+                "mean_wall_ms": 0.006957,
+                "mean_wall_frac": 1.5164764589182468e-07,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              },
+              "ORCH_DISPATCH": {
+                "mean_cpu_ms": 30.675928,
+                "mean_cpu_share": 0.03152666762244478,
+                "mean_wall_ms": 23728.236609,
+                "mean_wall_frac": 0.5172245541065205,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_SETUP": {
+                "mean_cpu_ms": 16.591154,
+                "mean_cpu_share": 0.017051278697446257,
+                "mean_wall_ms": 14836.047751,
+                "mean_wall_frac": null,
+                "in_wall_partition": false,
+                "wall_concurrent": false
+              },
+              "RESIDUAL_UNATTRIBUTED": {
+                "mean_cpu_ms": 3.540453,
+                "mean_cpu_share": 0.0036386408575443093,
+                "mean_wall_ms": 3.540453,
+                "mean_wall_frac": 7.717426517761224e-05,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "SERIALIZATION": {
+                "mean_cpu_ms": 0.258819,
+                "mean_cpu_share": 0.00026599686201420004,
+                "mean_wall_ms": 0.259762,
+                "mean_wall_frac": 5.662253240211609e-06,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "THREADPOOL": {
+                "mean_cpu_ms": 25.31334,
+                "mean_cpu_share": 0.026015358250740982,
+                "mean_wall_ms": 25.31334,
+                "mean_wall_frac": 0.0005517764008422253,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOKENIZATION": {
+                "mean_cpu_ms": 8.267866,
+                "mean_cpu_share": 0.008497159835846271,
+                "mean_wall_ms": 8.230573,
+                "mean_wall_frac": 0.00017940879973994727,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOOL_COMPUTE": {
+                "mean_cpu_ms": 810.255359,
+                "mean_cpu_share": 0.8327262794624394,
+                "mean_wall_ms": 6854.015065,
+                "mean_wall_frac": 0.14940279567548537,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              }
+            }
+          }
+        },
+        "wall_diagnostics": {
+          "per_task": {
+            "RH-02": {
+              "session_wall_s": 45.876083068000014,
+              "total_category_wall_s": 45.890609879,
+              "coverage_all_categories": 1.0003166532543433,
+              "coverage_partition_categories": 0.527519755122264,
+              "concurrent_category_wall_s": 6.854022022
+            }
+          }
+        }
+      },
+      "behavior_buckets": {
+        "session_meta": {
+          "RH-02": {
+            "behavior_bucket": "B3_retrieve_heavy",
+            "behavior_label": "retrieve-heavy (\u22655 calls)",
+            "task_label": "RH",
+            "turns": 15,
+            "tool_call_counts": {
+              "retrieve": 6,
+              "calculator": 1
+            },
+            "host_cpu_ms": 973.015238,
+            "above_cpu_floor": true
+          }
+        },
+        "buckets": {
+          "B3_retrieve_heavy": {
+            "label": "retrieve-heavy (\u22655 calls)",
+            "tasks": [
+              "RH-02"
+            ],
+            "task_labels": [
+              "RH"
+            ],
+            "mean_host_cpu_ms": 973.015238,
+            "mean_amenable_strict": 0.13761257148986192,
+            "mean_amenable_broad": 0.1636279297406029
+          }
+        },
+        "cpu_floor_ms": 200.0,
+        "note": "Buckets are assigned from realized tool calls and turn count, not from task archetype labels. Task-label tables are prompt-intent only."
+      },
+      "timer_overhead_ns_per_pair": 7679.65383,
+      "task_assignments": [
+        {
+          "task_id": "RH-02",
+          "profile": "rag_heavy",
+          "goal": "Build a simple guide to home baking by retrieving passages about bread, ingredients, and oven technique.",
+          "turns": [
+            "retrieve <- how to bake bread with flour and butter",
+            "retrieve <- what temperature should the oven be for baking",
+            "retrieve <- how much sugar and salt goes in a recipe",
+            "calculator <- 350 / 2 + 25",
+            "retrieve <- difference between baking with butter and oil",
+            "retrieve <- how long should bread rest before cutting",
+            "retrieve <- simple dinner recipes with vegetables and cheese",
+            "reasoning only"
+          ]
+        }
+      ],
+      "category_regions_override": {
+        "ORCH_SETUP": "REAL AGENT MODE: LangGraph first-step CPU residual (framework graph/session construction), the Phase 0 setup definition",
+        "ORCH_DISPATCH": "REAL AGENT MODE: LangGraph per-step CPU residual between stream events minus tagged tool CPU (completion handling, channel updates, handoff), the Phase 0 steady definition",
+        "PROMPT_ASSEMBLY": "REAL AGENT MODE: inside the framework, not separable; included in the ORCH buckets",
+        "CONTEXT_MGMT": "REAL AGENT MODE: inside the framework (LangGraph state channels), not separable; included in the ORCH buckets",
+        "HTTP_CLIENT": "OpenAI backend: LangChain callback wraps each LLM call (request build, response parse; network wait costs ~zero thread CPU). Remote search: mock search round-trip wall (I/O wait) also in HTTP_CLIENT.",
+        "LOGGING": "REAL AGENT MODE: not separately instrumented; inside ORCH buckets",
+        "TOOL_COMPUTE": "Local tool bodies only (code_exec, retrieve, calculator). Search is remote: HTTP envelope + I/O wait, not TOOL_COMPUTE."
+      },
+      "invariant": {
+        "total_thread_cpu_ns": 973015238,
+        "instrumented_cpu_ns": 973015238,
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "limit": 0.15,
+        "pass": true
+      },
+      "batch_attribution": {
+        "pooled_tool_compute_pct": 83.27262794624394,
+        "pooled_orch_pct": 4.857794631989104,
+        "pooled_orch_measured_pct": 4.857794631989104,
+        "pooled_orch_reconcile_pct": 0.0,
+        "pooled_residual_unattributed_pct": 0.3638640857544309,
+        "pooled_measured_pct": 99.63613591424557,
+        "pooled_step_inferred_pct": 0.0,
+        "pooled_residual_provenance_pct": 0.3638640857544309,
+        "pooled_harness_apu_pct": 5.734110301775151,
+        "pooled_harness_strict_pct": 5.734110301775151,
+        "pooled_harness_broad_pct": 16.362792974060287,
+        "pooled_client_http_pct": 0.0,
+        "pooled_client_parse_pct": 0.0,
+        "pooled_framework_pct": 8.027146847211041,
+        "pooled_threadpool_pct": 2.601535825074098,
+        "pooled_event_loop_pct": 0.0,
+        "batch_host_cpu_ms": 973.015238,
+        "orch_measured_pct_of_orch": 100.0,
+        "orch_reconcile_pct_of_orch": 0.0,
+        "harness_strict_definition": "harness_strict (ORCH_SETUP+ORCH_DISPATCH+TOKENIZATION+SERIALIZATION)",
+        "harness_broad_definition": "harness_broad (strict + HTTP_CLIENT + PROMPT_ASSEMBLY + CONTEXT_MGMT + LOGGING)",
+        "execution_note": "workers=1; concurrency=1 sessions"
+      },
+      "audit": {
+        "pass": true,
+        "publishable_ok": true,
+        "violations": [],
+        "warnings": [],
+        "platform": "linux",
+        "windows_tick_ms": null,
+        "min_quotable_session_cpu_ms": 50.0,
+        "n_seeds": 1,
+        "attribution_summary": {
+          "orch_measured_pct_of_host": 4.857794631989104,
+          "orch_reconcile_pct_of_host": 0.0,
+          "orch_reconcile_pct_of_orch": 0.0
+        }
+      }
+    },
+    {
+      "experiment": "real_agent_breakdown",
+      "result_validity": "debug_only",
+      "generated_utc": "2026-07-09T15:19:08.863369+00:00",
+      "setup_ref": {
+        "setup_digest": "26ea2d5f0707a651",
+        "task_suite_digest": "a88a9e1058964219",
+        "cpu_model": "Intel(R) Core(TM) Ultra 5 325"
+      },
+      "config": {
+        "profile": "mixed",
+        "payload_profile": "locality_ablation",
+        "search_locality": "remote",
+        "retrieve_locality": "local",
+        "seed": 3,
+        "sessions": 1,
+        "workers": 1,
+        "level": 1,
+        "sampled_task_ids": [
+          "RE-02"
+        ],
+        "task_sampling": "with_replacement (14-task main pool, rng sweep-{level}-{seed})",
+        "mode": "threads/scripted",
+        "llm_median_scale": 2.2222,
+        "instr_version": 3,
+        "instr_mode": "throttle"
+      },
+      "batch_wall_s": 5.60576131199997,
+      "sysmon": {
+        "status": "ok",
+        "interval_s": 1.0,
+        "n_samples": 5,
+        "samples": [
+          {
+            "t_s": 1.001,
+            "cpu_pct": 4.0
+          },
+          {
+            "t_s": 2.002,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 3.003,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 4.003,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 5.005,
+            "cpu_pct": 0.0
+          }
+        ],
+        "cpu_pct_median": 0.0,
+        "cpu_pct_max": 4.0,
+        "ctx_switches": 451,
+        "loadavg_start": [
+          0.162,
+          0.42,
+          0.259
+        ],
+        "loadavg_end": [
+          0.149,
+          0.413,
+          0.258
+        ]
+      },
+      "run": {
+        "env": {},
+        "config": {
+          "concurrency": 1,
+          "profile": "mixed",
+          "payload_profile": "locality_ablation",
+          "search_locality": "remote",
+          "retrieve_locality": "local",
+          "seed": 3,
+          "mode": "threads",
+          "backend": "scripted",
+          "llm_median_scale": 2.2222,
+          "workers": 1,
+          "total_cpu_basis": "process_time_all_threads",
+          "batch_process_cpu_ns": 29687688,
+          "session_process_cpu_sum_ns": 18655116,
+          "batch_reconcile_ns": 0,
+          "session_reconcile": true,
+          "worker_thread_cpu_ns": 20905709,
+          "instr_version": 3,
+          "instr_mode": "throttle",
+          "task_sampling": "explicit_task_ids",
+          "task_ids": [
+            "RE-02"
+          ]
+        },
+        "per_category": {
+          "ORCH_SETUP": {
+            "cpu_ns": 7709905,
+            "wall_ns": 2264090870,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "TOKENIZATION": {
+            "cpu_ns": 1699273,
+            "wall_ns": 2277558,
+            "bytes_in": 4708,
+            "bytes_out": 0,
+            "count": 3
+          },
+          "GC": {
+            "cpu_ns": 5738,
+            "wall_ns": 7692,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "HTTP_CLIENT": {
+            "cpu_ns": 159922,
+            "wall_ns": 367782951,
+            "bytes_in": 141,
+            "bytes_out": 42,
+            "count": 3
+          },
+          "SERIALIZATION": {
+            "cpu_ns": 35854,
+            "wall_ns": 48508,
+            "bytes_in": 0,
+            "bytes_out": 2486,
+            "count": 1
+          },
+          "FRAMEWORK": {
+            "cpu_ns": 4629513,
+            "wall_ns": 6204963,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "ORCH_DISPATCH": {
+            "cpu_ns": 2225280,
+            "wall_ns": 2957748380,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "THREADPOOL": {
+            "cpu_ns": 2189627,
+            "wall_ns": 2935086,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "RESIDUAL_UNATTRIBUTED": {
+            "cpu_ns": 4,
+            "wall_ns": 4,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          }
+        },
+        "per_session": [
+          {
+            "session_id": "agent_0",
+            "task_id": "RE-02",
+            "turns": 3,
+            "plan_len": 4,
+            "wall_s": 5.597993425000027,
+            "thread_cpu_ns": 18655116,
+            "process_cpu_ns": 18655116,
+            "instrumented_cpu_ns": 18655116,
+            "reconcile_cpu_ns": 4,
+            "orch_measured_cpu_ns": 9935185,
+            "orch_reconcile_cpu_ns": 0,
+            "residual_unattributed_cpu_ns": 4,
+            "parallel_cpu_trim_ns": 6351131,
+            "tool_call_counts": {
+              "search": 1
+            },
+            "tool_call_sequence": [
+              {
+                "tool": "search",
+                "query": "{\"query\": \"sleep exercise energy\", \"snippets\": [\"... sleep exercise energy ... excerpt 3132 ...\", \"... sleep exercise energy ... excerpt 2067 ...\", \"... sleep exercise energy ... excerpt 7331 ...\", \"... sleep exercise energy ... excerpt 8607 ...\", \"... sle",
+                "llm_step": 0
+              }
+            ],
+            "turn_boundaries_s": [
+              2.264804,
+              2.639255,
+              5.597268
+            ],
+            "turn_transition_ms": [
+              4.546453
+            ],
+            "backend": "scripted",
+            "replay": false,
+            "provenance": {
+              "measured": 18655112,
+              "step_inferred": 0,
+              "residual": 4
+            },
+            "search_locality": "remote",
+            "retrieve_locality": "local"
+          }
+        ],
+        "per_session_category": {
+          "agent_0": {
+            "ORCH_SETUP": {
+              "cpu_ns": 7709905,
+              "wall_ns": 2264090870,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 1699273,
+              "wall_ns": 2277558,
+              "bytes_in": 4708,
+              "bytes_out": 0,
+              "count": 3
+            },
+            "GC": {
+              "cpu_ns": 5738,
+              "wall_ns": 7692,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "HTTP_CLIENT": {
+              "cpu_ns": 159922,
+              "wall_ns": 367782951,
+              "bytes_in": 141,
+              "bytes_out": 42,
+              "count": 3
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 35854,
+              "wall_ns": 48508,
+              "bytes_in": 0,
+              "bytes_out": 2486,
+              "count": 1
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 4629513,
+              "wall_ns": 6204963,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 2225280,
+              "wall_ns": 2957748380,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "THREADPOOL": {
+              "cpu_ns": 2189627,
+              "wall_ns": 2935086,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 4,
+              "wall_ns": 4,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          }
+        },
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "totals": {
+          "thread_cpu_ns": 18655116,
+          "wall_ns": 5603053235,
+          "instrumented_cpu_ns": 18655116
+        },
+        "os_times_user_sys": {
+          "user": 0.03000000000000025,
+          "system": 0.0
+        },
+        "timeline": [],
+        "provenance_totals": {
+          "measured": 18655112,
+          "step_inferred": 0,
+          "residual": 4
+        },
+        "provenance_detail": {
+          "ORCH_SETUP|agent_0|locality_ablation|measured": 7709905,
+          "TOKENIZATION|agent_0|locality_ablation|measured": 1699273,
+          "GC|agent_0|locality_ablation|measured": 5738,
+          "HTTP_CLIENT|agent_0|locality_ablation|measured": 159922,
+          "SERIALIZATION|agent_0|locality_ablation|measured": 35854,
+          "FRAMEWORK|agent_0|locality_ablation|measured": 4629513,
+          "ORCH_DISPATCH|agent_0|locality_ablation|measured": 2225280,
+          "THREADPOOL|agent_0|locality_ablation|measured": 2189627,
+          "RESIDUAL_UNATTRIBUTED|agent_0|locality_ablation|residual": 4
+        }
+      },
+      "per_task": {
+        "RE-02": {
+          "categories": {
+            "ORCH_SETUP": {
+              "cpu_ns": 7709905,
+              "wall_ns": 2264090870,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 1699273,
+              "wall_ns": 2277558,
+              "bytes_in": 4708,
+              "bytes_out": 0,
+              "count": 3
+            },
+            "GC": {
+              "cpu_ns": 5738,
+              "wall_ns": 7692,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "HTTP_CLIENT": {
+              "cpu_ns": 159922,
+              "wall_ns": 367782951,
+              "bytes_in": 141,
+              "bytes_out": 42,
+              "count": 3
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 35854,
+              "wall_ns": 48508,
+              "bytes_in": 0,
+              "bytes_out": 2486,
+              "count": 1
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 4629513,
+              "wall_ns": 6204963,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 2225280,
+              "wall_ns": 2957748380,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "THREADPOOL": {
+              "cpu_ns": 2189627,
+              "wall_ns": 2935086,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 4,
+              "wall_ns": 4,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          },
+          "sessions": [
+            "agent_0"
+          ],
+          "instrumented_cpu_ns": 18655116,
+          "amenable_strict_ns": 16299825,
+          "amenable_broad_ns": 18649374,
+          "amenable_strict_share": 0.8737455719921549,
+          "amenable_broad_share": 0.9996922023963829
+        }
+      },
+      "per_task_wall_cpu": {
+        "per_task": {
+          "RE-02": {
+            "session_id": "agent_0",
+            "session_wall_s": 5.597993425000027,
+            "llm_io_wait_s": 0.0,
+            "remote_tool_io_wait_s": 0.367782951,
+            "non_llm_wall_s": 5.230210474000027,
+            "host_cpu_ms": 18.655116,
+            "llm_io_pct_of_session_wall": 0.0,
+            "remote_tool_io_pct_of_session_wall": 6.5699068054907235,
+            "host_cpu_pct_of_session_wall": 0.33324647929538986,
+            "tool_cpu_ms": 0.0,
+            "harness_cpu_ms": 11.835972,
+            "cpu_by_category_ms": {
+              "ORCH_SETUP": 7.709905,
+              "TOKENIZATION": 1.699273,
+              "GC": 0.005738,
+              "HTTP_CLIENT": 0.159922,
+              "SERIALIZATION": 0.035854,
+              "FRAMEWORK": 4.629513,
+              "ORCH_DISPATCH": 2.22528,
+              "THREADPOOL": 2.189627,
+              "RESIDUAL_UNATTRIBUTED": 4e-06
+            },
+            "tool_call_counts": {
+              "search": 1
+            }
+          }
+        },
+        "totals": {
+          "session_wall_s": 5.597993425000027,
+          "llm_io_wait_s": 0.0,
+          "remote_tool_io_wait_s": 0.367782951,
+          "host_cpu_ms": 18.655116,
+          "llm_io_pct_of_session_wall": 0.0,
+          "remote_tool_io_pct_of_session_wall": 6.5699068054907235,
+          "host_cpu_pct_of_session_wall": 0.33324647929538986
+        }
+      },
+      "category_averages": {
+        "overall": {
+          "task_count": 1,
+          "tasks": [
+            "RE-02"
+          ],
+          "mean_instrumented_cpu_ms": 18.655116,
+          "mean_session_wall_s": 5.597993425000027,
+          "mean_amenable_strict_share": 0.8737455719921549,
+          "mean_amenable_broad_share": 0.9996922023963829,
+          "mean_wall_frac_sum_partition": 0.5961059966768332,
+          "categories": {
+            "FRAMEWORK": {
+              "mean_cpu_ms": 4.629513,
+              "mean_cpu_share": 0.24816318483358668,
+              "mean_wall_ms": 6.204963,
+              "mean_wall_frac": 0.0011084262750808733,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "GC": {
+              "mean_cpu_ms": 0.005738,
+              "mean_cpu_share": 0.00030758318522382814,
+              "mean_wall_ms": 0.007692,
+              "mean_wall_frac": 1.3740637789334244e-06,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            },
+            "HTTP_CLIENT": {
+              "mean_cpu_ms": 0.159922,
+              "mean_cpu_share": 0.008572554574305514,
+              "mean_wall_ms": 367.782951,
+              "mean_wall_frac": 0.06569906805490723,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_DISPATCH": {
+              "mean_cpu_ms": 2.22528,
+              "mean_cpu_share": 0.11928524057422103,
+              "mean_wall_ms": 2957.74838,
+              "mean_wall_frac": 0.5283586734473497,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_SETUP": {
+              "mean_cpu_ms": 7.709905,
+              "mean_cpu_share": 0.41328636069590774,
+              "mean_wall_ms": 2264.09087,
+              "mean_wall_frac": null,
+              "in_wall_partition": false,
+              "wall_concurrent": false
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "mean_cpu_ms": 4e-06,
+              "mean_cpu_share": 2.144183933243835e-07,
+              "mean_wall_ms": 4e-06,
+              "mean_wall_frac": 7.145417467152493e-10,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "SERIALIZATION": {
+              "mean_cpu_ms": 0.035854,
+              "mean_cpu_share": 0.0019219392685631115,
+              "mean_wall_ms": 0.048508,
+              "mean_wall_frac": 8.665247762415828e-06,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "THREADPOOL": {
+              "mean_cpu_ms": 2.189627,
+              "mean_cpu_share": 0.11737407582992247,
+              "mean_wall_ms": 2.935086,
+              "mean_wall_frac": 0.0005243103692998685,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOKENIZATION": {
+              "mean_cpu_ms": 1.699273,
+              "mean_cpu_share": 0.09108884661987629,
+              "mean_wall_ms": 2.277558,
+              "mean_wall_frac": 0.0004068525678913224,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            }
+          }
+        },
+        "by_archetype": {
+          "RE": {
+            "label": "reasoning_heavy",
+            "task_count": 1,
+            "tasks": [
+              "RE-02"
+            ],
+            "mean_instrumented_cpu_ms": 18.655116,
+            "mean_session_wall_s": 5.597993425000027,
+            "mean_amenable_strict_share": 0.8737455719921549,
+            "mean_amenable_broad_share": 0.9996922023963829,
+            "mean_wall_frac_sum_partition": 0.5961059966768332,
+            "categories": {
+              "FRAMEWORK": {
+                "mean_cpu_ms": 4.629513,
+                "mean_cpu_share": 0.24816318483358668,
+                "mean_wall_ms": 6.204963,
+                "mean_wall_frac": 0.0011084262750808733,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "GC": {
+                "mean_cpu_ms": 0.005738,
+                "mean_cpu_share": 0.00030758318522382814,
+                "mean_wall_ms": 0.007692,
+                "mean_wall_frac": 1.3740637789334244e-06,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              },
+              "HTTP_CLIENT": {
+                "mean_cpu_ms": 0.159922,
+                "mean_cpu_share": 0.008572554574305514,
+                "mean_wall_ms": 367.782951,
+                "mean_wall_frac": 0.06569906805490723,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_DISPATCH": {
+                "mean_cpu_ms": 2.22528,
+                "mean_cpu_share": 0.11928524057422103,
+                "mean_wall_ms": 2957.74838,
+                "mean_wall_frac": 0.5283586734473497,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_SETUP": {
+                "mean_cpu_ms": 7.709905,
+                "mean_cpu_share": 0.41328636069590774,
+                "mean_wall_ms": 2264.09087,
+                "mean_wall_frac": null,
+                "in_wall_partition": false,
+                "wall_concurrent": false
+              },
+              "RESIDUAL_UNATTRIBUTED": {
+                "mean_cpu_ms": 4e-06,
+                "mean_cpu_share": 2.144183933243835e-07,
+                "mean_wall_ms": 4e-06,
+                "mean_wall_frac": 7.145417467152493e-10,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "SERIALIZATION": {
+                "mean_cpu_ms": 0.035854,
+                "mean_cpu_share": 0.0019219392685631115,
+                "mean_wall_ms": 0.048508,
+                "mean_wall_frac": 8.665247762415828e-06,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "THREADPOOL": {
+                "mean_cpu_ms": 2.189627,
+                "mean_cpu_share": 0.11737407582992247,
+                "mean_wall_ms": 2.935086,
+                "mean_wall_frac": 0.0005243103692998685,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOKENIZATION": {
+                "mean_cpu_ms": 1.699273,
+                "mean_cpu_share": 0.09108884661987629,
+                "mean_wall_ms": 2.277558,
+                "mean_wall_frac": 0.0004068525678913224,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              }
+            }
+          }
+        },
+        "wall_diagnostics": {
+          "per_task": {
+            "RE-02": {
+              "session_wall_s": 5.597993425000027,
+              "total_category_wall_s": 5.601096012,
+              "coverage_all_categories": 1.000554231983579,
+              "coverage_partition_categories": 0.5961059966768361,
+              "concurrent_category_wall_s": 7.692e-06
+            }
+          }
+        }
+      },
+      "behavior_buckets": {
+        "session_meta": {
+          "RE-02": {
+            "behavior_bucket": "B1_search_only",
+            "behavior_label": "search only (no local code/retrieve)",
+            "task_label": "RE",
+            "turns": 3,
+            "tool_call_counts": {
+              "search": 1
+            },
+            "host_cpu_ms": 18.655116,
+            "above_cpu_floor": false
+          }
+        },
+        "buckets": {
+          "B1_search_only": {
+            "label": "search only (no local code/retrieve)",
+            "tasks": [
+              "RE-02"
+            ],
+            "task_labels": [
+              "RE"
+            ],
+            "mean_host_cpu_ms": 18.655116,
+            "mean_amenable_strict": 0.8737455719921549,
+            "mean_amenable_broad": 0.9996922023963829
+          }
+        },
+        "cpu_floor_ms": 200.0,
+        "note": "Buckets are assigned from realized tool calls and turn count, not from task archetype labels. Task-label tables are prompt-intent only."
+      },
+      "timer_overhead_ns_per_pair": 8614.42451,
+      "task_assignments": [
+        {
+          "task_id": "RE-02",
+          "profile": "reasoning_heavy",
+          "goal": "Is it better to sleep eight hours or exercise an extra hour? Reason through the trade-offs, checking one fact in the corpus.",
+          "turns": [
+            "reasoning only",
+            "search <- sleep exercise energy",
+            "reasoning only",
+            "reasoning only"
+          ]
+        }
+      ],
+      "category_regions_override": {
+        "ORCH_SETUP": "REAL AGENT MODE: LangGraph first-step CPU residual (framework graph/session construction), the Phase 0 setup definition",
+        "ORCH_DISPATCH": "REAL AGENT MODE: LangGraph per-step CPU residual between stream events minus tagged tool CPU (completion handling, channel updates, handoff), the Phase 0 steady definition",
+        "PROMPT_ASSEMBLY": "REAL AGENT MODE: inside the framework, not separable; included in the ORCH buckets",
+        "CONTEXT_MGMT": "REAL AGENT MODE: inside the framework (LangGraph state channels), not separable; included in the ORCH buckets",
+        "HTTP_CLIENT": "OpenAI backend: LangChain callback wraps each LLM call (request build, response parse; network wait costs ~zero thread CPU). Remote search: mock search round-trip wall (I/O wait) also in HTTP_CLIENT.",
+        "LOGGING": "REAL AGENT MODE: not separately instrumented; inside ORCH buckets",
+        "TOOL_COMPUTE": "Local tool bodies only (code_exec, retrieve, calculator). Search is remote: HTTP envelope + I/O wait, not TOOL_COMPUTE."
+      },
+      "invariant": {
+        "total_thread_cpu_ns": 18655116,
+        "instrumented_cpu_ns": 18655116,
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "limit": 0.15,
+        "pass": true
+      },
+      "batch_attribution": {
+        "pooled_tool_compute_pct": 0.0,
+        "pooled_orch_pct": 53.25716012701288,
+        "pooled_orch_measured_pct": 53.25716012701288,
+        "pooled_orch_reconcile_pct": 0.0,
+        "pooled_residual_unattributed_pct": 2.144183933243835e-05,
+        "pooled_measured_pct": 99.99997855816066,
+        "pooled_step_inferred_pct": 0.0,
+        "pooled_residual_provenance_pct": 2.144183933243835e-05,
+        "pooled_harness_apu_pct": 62.55823871585682,
+        "pooled_harness_strict_pct": 62.55823871585682,
+        "pooled_harness_broad_pct": 99.96922023963829,
+        "pooled_client_http_pct": 0.0,
+        "pooled_client_parse_pct": 0.0,
+        "pooled_framework_pct": 24.816318483358668,
+        "pooled_threadpool_pct": 11.737407582992248,
+        "pooled_event_loop_pct": 0.0,
+        "batch_host_cpu_ms": 18.655116,
+        "orch_measured_pct_of_orch": 100.0,
+        "orch_reconcile_pct_of_orch": 0.0,
+        "harness_strict_definition": "harness_strict (ORCH_SETUP+ORCH_DISPATCH+TOKENIZATION+SERIALIZATION)",
+        "harness_broad_definition": "harness_broad (strict + HTTP_CLIENT + PROMPT_ASSEMBLY + CONTEXT_MGMT + LOGGING)",
+        "execution_note": "workers=1; concurrency=1 sessions"
+      },
+      "audit": {
+        "pass": true,
+        "publishable_ok": true,
+        "violations": [],
+        "warnings": [],
+        "platform": "linux",
+        "windows_tick_ms": null,
+        "min_quotable_session_cpu_ms": 50.0,
+        "n_seeds": 1,
+        "attribution_summary": {
+          "orch_measured_pct_of_host": 53.25716012701288,
+          "orch_reconcile_pct_of_host": 0.0,
+          "orch_reconcile_pct_of_orch": 0.0
+        }
+      }
+    },
+    {
+      "experiment": "real_agent_breakdown",
+      "result_validity": "debug_only",
+      "generated_utc": "2026-07-09T15:19:19.313001+00:00",
+      "setup_ref": {
+        "setup_digest": "26ea2d5f0707a651",
+        "task_suite_digest": "a88a9e1058964219",
+        "cpu_model": "Intel(R) Core(TM) Ultra 5 325"
+      },
+      "config": {
+        "profile": "mixed",
+        "payload_profile": "locality_ablation",
+        "search_locality": "remote",
+        "retrieve_locality": "local",
+        "seed": 4,
+        "sessions": 1,
+        "workers": 1,
+        "level": 1,
+        "sampled_task_ids": [
+          "RE-01"
+        ],
+        "task_sampling": "with_replacement (14-task main pool, rng sweep-{level}-{seed})",
+        "mode": "threads/scripted",
+        "llm_median_scale": 2.2222,
+        "instr_version": 3,
+        "instr_mode": "throttle"
+      },
+      "batch_wall_s": 9.55344691700003,
+      "sysmon": {
+        "status": "ok",
+        "interval_s": 1.0,
+        "n_samples": 9,
+        "samples": [
+          {
+            "t_s": 1.001,
+            "cpu_pct": 4.6
+          },
+          {
+            "t_s": 2.002,
+            "cpu_pct": 0.5
+          },
+          {
+            "t_s": 3.003,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 4.004,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 5.004,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 6.006,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 7.007,
+            "cpu_pct": 0.1
+          },
+          {
+            "t_s": 8.007,
+            "cpu_pct": 0.0
+          },
+          {
+            "t_s": 9.008,
+            "cpu_pct": 0.1
+          }
+        ],
+        "cpu_pct_median": 0.1,
+        "cpu_pct_max": 4.6,
+        "ctx_switches": 710,
+        "loadavg_start": [
+          0.149,
+          0.413,
+          0.258
+        ],
+        "loadavg_end": [
+          0.2,
+          0.415,
+          0.261
+        ]
+      },
+      "run": {
+        "env": {},
+        "config": {
+          "concurrency": 1,
+          "profile": "mixed",
+          "payload_profile": "locality_ablation",
+          "search_locality": "remote",
+          "retrieve_locality": "local",
+          "seed": 4,
+          "mode": "threads",
+          "backend": "scripted",
+          "llm_median_scale": 2.2222,
+          "workers": 1,
+          "total_cpu_basis": "process_time_all_threads",
+          "batch_process_cpu_ns": 41969219,
+          "session_process_cpu_sum_ns": 22261875,
+          "batch_reconcile_ns": 0,
+          "session_reconcile": true,
+          "worker_thread_cpu_ns": 31806534,
+          "instr_version": 3,
+          "instr_mode": "throttle",
+          "task_sampling": "explicit_task_ids",
+          "task_ids": [
+            "RE-01"
+          ]
+        },
+        "per_category": {
+          "ORCH_SETUP": {
+            "cpu_ns": 10140299,
+            "wall_ns": 2999662555,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "TOKENIZATION": {
+            "cpu_ns": 919292,
+            "wall_ns": 1512944,
+            "bytes_in": 4029,
+            "bytes_out": 0,
+            "count": 3
+          },
+          "TOOL_COMPUTE": {
+            "cpu_ns": 699987,
+            "wall_ns": 1157423,
+            "bytes_in": 15,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "SERIALIZATION": {
+            "cpu_ns": 14294,
+            "wall_ns": 23790,
+            "bytes_in": 0,
+            "bytes_out": 1162,
+            "count": 1
+          },
+          "FRAMEWORK": {
+            "cpu_ns": 5624540,
+            "wall_ns": 9279132,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "ORCH_DISPATCH": {
+            "cpu_ns": 2238652,
+            "wall_ns": 6532711548,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 2
+          },
+          "THREADPOOL": {
+            "cpu_ns": 2624807,
+            "wall_ns": 4332979,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          },
+          "RESIDUAL_UNATTRIBUTED": {
+            "cpu_ns": 4,
+            "wall_ns": 4,
+            "bytes_in": 0,
+            "bytes_out": 0,
+            "count": 1
+          }
+        },
+        "per_session": [
+          {
+            "session_id": "agent_0",
+            "task_id": "RE-01",
+            "turns": 3,
+            "plan_len": 4,
+            "wall_s": 9.540936558999988,
+            "thread_cpu_ns": 22261875,
+            "process_cpu_ns": 22261875,
+            "instrumented_cpu_ns": 22261875,
+            "reconcile_cpu_ns": 4,
+            "orch_measured_cpu_ns": 12378951,
+            "orch_reconcile_cpu_ns": 0,
+            "residual_unattributed_cpu_ns": 4,
+            "parallel_cpu_trim_ns": 14487577,
+            "tool_call_counts": {
+              "calculator": 1
+            },
+            "tool_call_sequence": [
+              {
+                "tool": "calculator",
+                "query": "{\"expression\": \"80 / (100 - 80)\", \"engine\": \"sympy\", \"query\": \"80 / (100 - 80)\", \"value\": 4.0, \"padding\": \"into often previous result by on an rarely water with garden cloth travel note into schedule answer of schedule market section item light water quick",
+                "llm_step": 0
+              }
+            ],
+            "turn_boundaries_s": [
+              3.000386,
+              3.007056,
+              9.540302
+            ],
+            "turn_transition_ms": [
+              4.654932
+            ],
+            "backend": "scripted",
+            "replay": false,
+            "provenance": {
+              "measured": 22261871,
+              "step_inferred": 0,
+              "residual": 4
+            },
+            "search_locality": "remote",
+            "retrieve_locality": "local"
+          }
+        ],
+        "per_session_category": {
+          "agent_0": {
+            "ORCH_SETUP": {
+              "cpu_ns": 10140299,
+              "wall_ns": 2999662555,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 919292,
+              "wall_ns": 1512944,
+              "bytes_in": 4029,
+              "bytes_out": 0,
+              "count": 3
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 699987,
+              "wall_ns": 1157423,
+              "bytes_in": 15,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 14294,
+              "wall_ns": 23790,
+              "bytes_in": 0,
+              "bytes_out": 1162,
+              "count": 1
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 5624540,
+              "wall_ns": 9279132,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 2238652,
+              "wall_ns": 6532711548,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "THREADPOOL": {
+              "cpu_ns": 2624807,
+              "wall_ns": 4332979,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 4,
+              "wall_ns": 4,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          }
+        },
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "totals": {
+          "thread_cpu_ns": 22261875,
+          "wall_ns": 9549791977,
+          "instrumented_cpu_ns": 22261875
+        },
+        "os_times_user_sys": {
+          "user": 0.040000000000000036,
+          "system": 0.0
+        },
+        "timeline": [],
+        "provenance_totals": {
+          "measured": 22261871,
+          "step_inferred": 0,
+          "residual": 4
+        },
+        "provenance_detail": {
+          "ORCH_SETUP|agent_0|locality_ablation|measured": 10140299,
+          "TOKENIZATION|agent_0|locality_ablation|measured": 919292,
+          "TOOL_COMPUTE|agent_0|locality_ablation|measured": 699987,
+          "SERIALIZATION|agent_0|locality_ablation|measured": 14294,
+          "FRAMEWORK|agent_0|locality_ablation|measured": 5624540,
+          "ORCH_DISPATCH|agent_0|locality_ablation|measured": 2238652,
+          "THREADPOOL|agent_0|locality_ablation|measured": 2624807,
+          "RESIDUAL_UNATTRIBUTED|agent_0|locality_ablation|residual": 4
+        }
+      },
+      "per_task": {
+        "RE-01": {
+          "categories": {
+            "ORCH_SETUP": {
+              "cpu_ns": 10140299,
+              "wall_ns": 2999662555,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "TOKENIZATION": {
+              "cpu_ns": 919292,
+              "wall_ns": 1512944,
+              "bytes_in": 4029,
+              "bytes_out": 0,
+              "count": 3
+            },
+            "TOOL_COMPUTE": {
+              "cpu_ns": 699987,
+              "wall_ns": 1157423,
+              "bytes_in": 15,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "SERIALIZATION": {
+              "cpu_ns": 14294,
+              "wall_ns": 23790,
+              "bytes_in": 0,
+              "bytes_out": 1162,
+              "count": 1
+            },
+            "FRAMEWORK": {
+              "cpu_ns": 5624540,
+              "wall_ns": 9279132,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "ORCH_DISPATCH": {
+              "cpu_ns": 2238652,
+              "wall_ns": 6532711548,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 2
+            },
+            "THREADPOOL": {
+              "cpu_ns": 2624807,
+              "wall_ns": 4332979,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "cpu_ns": 4,
+              "wall_ns": 4,
+              "bytes_in": 0,
+              "bytes_out": 0,
+              "count": 1
+            }
+          },
+          "sessions": [
+            "agent_0"
+          ],
+          "instrumented_cpu_ns": 22261875,
+          "amenable_strict_ns": 18937077,
+          "amenable_broad_ns": 21561884,
+          "amenable_strict_share": 0.8506505853617451,
+          "amenable_broad_share": 0.9685565119739465
+        }
+      },
+      "per_task_wall_cpu": {
+        "per_task": {
+          "RE-01": {
+            "session_id": "agent_0",
+            "session_wall_s": 9.540936558999988,
+            "llm_io_wait_s": 0.0,
+            "remote_tool_io_wait_s": 0.0,
+            "non_llm_wall_s": 9.540936558999988,
+            "host_cpu_ms": 22.261875,
+            "llm_io_pct_of_session_wall": 0.0,
+            "remote_tool_io_pct_of_session_wall": 0.0,
+            "host_cpu_pct_of_session_wall": 0.23333008098665453,
+            "tool_cpu_ms": 0.699987,
+            "harness_cpu_ms": 13.312537,
+            "cpu_by_category_ms": {
+              "ORCH_SETUP": 10.140299,
+              "TOKENIZATION": 0.919292,
+              "TOOL_COMPUTE": 0.699987,
+              "SERIALIZATION": 0.014294,
+              "FRAMEWORK": 5.62454,
+              "ORCH_DISPATCH": 2.238652,
+              "THREADPOOL": 2.624807,
+              "RESIDUAL_UNATTRIBUTED": 4e-06
+            },
+            "tool_call_counts": {
+              "calculator": 1
+            }
+          }
+        },
+        "totals": {
+          "session_wall_s": 9.540936558999988,
+          "llm_io_wait_s": 0.0,
+          "remote_tool_io_wait_s": 0.0,
+          "host_cpu_ms": 22.261875,
+          "llm_io_pct_of_session_wall": 0.0,
+          "remote_tool_io_pct_of_session_wall": 0.0,
+          "host_cpu_pct_of_session_wall": 0.23333008098665453
+        }
+      },
+      "category_averages": {
+        "overall": {
+          "task_count": 1,
+          "tasks": [
+            "RE-01"
+          ],
+          "mean_instrumented_cpu_ms": 22.261875,
+          "mean_session_wall_s": 9.540936558999988,
+          "mean_amenable_strict_share": 0.8506505853617451,
+          "mean_amenable_broad_share": 0.9685565119739465,
+          "mean_wall_frac_sum_partition": 0.6862911577400007,
+          "categories": {
+            "FRAMEWORK": {
+              "mean_cpu_ms": 5.62454,
+              "mean_cpu_share": 0.25265347146186024,
+              "mean_wall_ms": 9.279132,
+              "mean_wall_frac": 0.0009725598679562515,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_DISPATCH": {
+              "mean_cpu_ms": 2.238652,
+              "mean_cpu_share": 0.10055990342233077,
+              "mean_wall_ms": 6532.711548,
+              "mean_wall_frac": 0.684703383950046,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "ORCH_SETUP": {
+              "mean_cpu_ms": 10.140299,
+              "mean_cpu_share": 0.45550067099020186,
+              "mean_wall_ms": 2999.662555,
+              "mean_wall_frac": null,
+              "in_wall_partition": false,
+              "wall_concurrent": false
+            },
+            "RESIDUAL_UNATTRIBUTED": {
+              "mean_cpu_ms": 4e-06,
+              "mean_cpu_share": 1.7967938459810775e-07,
+              "mean_wall_ms": 4e-06,
+              "mean_wall_frac": 4.1924605359908725e-10,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "SERIALIZATION": {
+              "mean_cpu_ms": 0.014294,
+              "mean_cpu_share": 0.000642084280861338,
+              "mean_wall_ms": 0.02379,
+              "mean_wall_frac": 2.4934659037805714e-06,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "THREADPOOL": {
+              "mean_cpu_ms": 2.624807,
+              "mean_cpu_share": 0.11790592661220135,
+              "mean_wall_ms": 4.332979,
+              "mean_wall_frac": 0.00045414608651942986,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOKENIZATION": {
+              "mean_cpu_ms": 0.919292,
+              "mean_cpu_share": 0.041294455206490915,
+              "mean_wall_ms": 1.512944,
+              "mean_wall_frac": 0.00015857395032910438,
+              "in_wall_partition": true,
+              "wall_concurrent": false
+            },
+            "TOOL_COMPUTE": {
+              "mean_cpu_ms": 0.699987,
+              "mean_cpu_share": 0.03144330834666891,
+              "mean_wall_ms": 1.157423,
+              "mean_wall_frac": 0.0001213112562737041,
+              "in_wall_partition": false,
+              "wall_concurrent": true
+            }
+          }
+        },
+        "by_archetype": {
+          "RE": {
+            "label": "reasoning_heavy",
+            "task_count": 1,
+            "tasks": [
+              "RE-01"
+            ],
+            "mean_instrumented_cpu_ms": 22.261875,
+            "mean_session_wall_s": 9.540936558999988,
+            "mean_amenable_strict_share": 0.8506505853617451,
+            "mean_amenable_broad_share": 0.9685565119739465,
+            "mean_wall_frac_sum_partition": 0.6862911577400007,
+            "categories": {
+              "FRAMEWORK": {
+                "mean_cpu_ms": 5.62454,
+                "mean_cpu_share": 0.25265347146186024,
+                "mean_wall_ms": 9.279132,
+                "mean_wall_frac": 0.0009725598679562515,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_DISPATCH": {
+                "mean_cpu_ms": 2.238652,
+                "mean_cpu_share": 0.10055990342233077,
+                "mean_wall_ms": 6532.711548,
+                "mean_wall_frac": 0.684703383950046,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "ORCH_SETUP": {
+                "mean_cpu_ms": 10.140299,
+                "mean_cpu_share": 0.45550067099020186,
+                "mean_wall_ms": 2999.662555,
+                "mean_wall_frac": null,
+                "in_wall_partition": false,
+                "wall_concurrent": false
+              },
+              "RESIDUAL_UNATTRIBUTED": {
+                "mean_cpu_ms": 4e-06,
+                "mean_cpu_share": 1.7967938459810775e-07,
+                "mean_wall_ms": 4e-06,
+                "mean_wall_frac": 4.1924605359908725e-10,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "SERIALIZATION": {
+                "mean_cpu_ms": 0.014294,
+                "mean_cpu_share": 0.000642084280861338,
+                "mean_wall_ms": 0.02379,
+                "mean_wall_frac": 2.4934659037805714e-06,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "THREADPOOL": {
+                "mean_cpu_ms": 2.624807,
+                "mean_cpu_share": 0.11790592661220135,
+                "mean_wall_ms": 4.332979,
+                "mean_wall_frac": 0.00045414608651942986,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOKENIZATION": {
+                "mean_cpu_ms": 0.919292,
+                "mean_cpu_share": 0.041294455206490915,
+                "mean_wall_ms": 1.512944,
+                "mean_wall_frac": 0.00015857395032910438,
+                "in_wall_partition": true,
+                "wall_concurrent": false
+              },
+              "TOOL_COMPUTE": {
+                "mean_cpu_ms": 0.699987,
+                "mean_cpu_share": 0.03144330834666891,
+                "mean_wall_ms": 1.157423,
+                "mean_wall_frac": 0.0001213112562737041,
+                "in_wall_partition": false,
+                "wall_concurrent": true
+              }
+            }
+          }
+        },
+        "wall_diagnostics": {
+          "per_task": {
+            "RE-01": {
+              "session_wall_s": 9.540936558999988,
+              "total_category_wall_s": 9.548680375,
+              "coverage_all_categories": 1.000811641179346,
+              "coverage_partition_categories": 0.6862911578119311,
+              "concurrent_category_wall_s": 0.001157423
+            }
+          }
+        }
+      },
+      "behavior_buckets": {
+        "session_meta": {
+          "RE-01": {
+            "behavior_bucket": "B5_other",
+            "behavior_label": "other tool mix",
+            "task_label": "RE",
+            "turns": 3,
+            "tool_call_counts": {
+              "calculator": 1
+            },
+            "host_cpu_ms": 22.261875,
+            "above_cpu_floor": false
+          }
+        },
+        "buckets": {
+          "B5_other": {
+            "label": "other tool mix",
+            "tasks": [
+              "RE-01"
+            ],
+            "task_labels": [
+              "RE"
+            ],
+            "mean_host_cpu_ms": 22.261875,
+            "mean_amenable_strict": 0.8506505853617451,
+            "mean_amenable_broad": 0.9685565119739465
+          }
+        },
+        "cpu_floor_ms": 200.0,
+        "note": "Buckets are assigned from realized tool calls and turn count, not from task archetype labels. Task-label tables are prompt-intent only."
+      },
+      "timer_overhead_ns_per_pair": 7446.45181,
+      "task_assignments": [
+        {
+          "task_id": "RE-01",
+          "profile": "reasoning_heavy",
+          "goal": "A train leaves at 9am going 80 km per hour and another leaves at 10am going 100 km per hour on the same route. Reason through when the second catches the first, and verify the arithmetic.",
+          "turns": [
+            "reasoning only",
+            "reasoning only",
+            "calculator <- 80 / (100 - 80)",
+            "reasoning only"
+          ]
+        }
+      ],
+      "category_regions_override": {
+        "ORCH_SETUP": "REAL AGENT MODE: LangGraph first-step CPU residual (framework graph/session construction), the Phase 0 setup definition",
+        "ORCH_DISPATCH": "REAL AGENT MODE: LangGraph per-step CPU residual between stream events minus tagged tool CPU (completion handling, channel updates, handoff), the Phase 0 steady definition",
+        "PROMPT_ASSEMBLY": "REAL AGENT MODE: inside the framework, not separable; included in the ORCH buckets",
+        "CONTEXT_MGMT": "REAL AGENT MODE: inside the framework (LangGraph state channels), not separable; included in the ORCH buckets",
+        "HTTP_CLIENT": "OpenAI backend: LangChain callback wraps each LLM call (request build, response parse; network wait costs ~zero thread CPU). Remote search: mock search round-trip wall (I/O wait) also in HTTP_CLIENT.",
+        "LOGGING": "REAL AGENT MODE: not separately instrumented; inside ORCH buckets",
+        "TOOL_COMPUTE": "Local tool bodies only (code_exec, retrieve, calculator). Search is remote: HTTP envelope + I/O wait, not TOOL_COMPUTE."
+      },
+      "invariant": {
+        "total_thread_cpu_ns": 22261875,
+        "instrumented_cpu_ns": 22261875,
+        "residual_cpu_ns": 0,
+        "residual_fraction": 0.0,
+        "limit": 0.15,
+        "pass": true
+      },
+      "batch_attribution": {
+        "pooled_tool_compute_pct": 3.1443308346668912,
+        "pooled_orch_pct": 55.60605744125326,
+        "pooled_orch_measured_pct": 55.60605744125326,
+        "pooled_orch_reconcile_pct": 0.0,
+        "pooled_residual_unattributed_pct": 1.7967938459810777e-05,
+        "pooled_measured_pct": 99.99998203206154,
+        "pooled_step_inferred_pct": 0.0,
+        "pooled_residual_provenance_pct": 1.7967938459810777e-05,
+        "pooled_harness_apu_pct": 59.79971138998849,
+        "pooled_harness_strict_pct": 59.79971138998849,
+        "pooled_harness_broad_pct": 96.85565119739465,
+        "pooled_client_http_pct": 0.0,
+        "pooled_client_parse_pct": 0.0,
+        "pooled_framework_pct": 25.265347146186024,
+        "pooled_threadpool_pct": 11.790592661220135,
+        "pooled_event_loop_pct": 0.0,
+        "batch_host_cpu_ms": 22.261875,
+        "orch_measured_pct_of_orch": 100.0,
+        "orch_reconcile_pct_of_orch": 0.0,
+        "harness_strict_definition": "harness_strict (ORCH_SETUP+ORCH_DISPATCH+TOKENIZATION+SERIALIZATION)",
+        "harness_broad_definition": "harness_broad (strict + HTTP_CLIENT + PROMPT_ASSEMBLY + CONTEXT_MGMT + LOGGING)",
+        "execution_note": "workers=1; concurrency=1 sessions"
+      },
+      "audit": {
+        "pass": true,
+        "publishable_ok": true,
+        "violations": [],
+        "warnings": [],
+        "platform": "linux",
+        "windows_tick_ms": null,
+        "min_quotable_session_cpu_ms": 50.0,
+        "n_seeds": 1,
+        "attribution_summary": {
+          "orch_measured_pct_of_host": 55.60605744125326,
+          "orch_reconcile_pct_of_host": 0.0,
+          "orch_reconcile_pct_of_orch": 0.0
+        }
+      }
+    }
+  ],
+  "reproduce_cmd": "python -m apu_characterization.experiments.concurrency_sweep --backend scripted --profile mixed --seeds 0,1,2,3,4 --levels 1 --search-locality remote --llm-scale 2.2222 --stem latency_collapse_promo_s2.2222_c1 --no-anchor --instr-mode throttle --allow-dirty",
+  "promotion": {
+    "label": "mock-latency-sweep, seeded lognormal LLM (sigma 0.6), throttle instrumentation (9.6 percent residual tax at c=100 vs stripped), audit-gated, n=5",
+    "class": "mock_latency_sweep_promotion",
+    "policy_ref": "apu_characterization/VERIFIABLE_DATA.md, section 'Mock latency-collapse promotion class'"
+  },
+  "sweep_summary": {
+    "n_runs": 5,
+    "all_invariant_pass": true,
+    "all_audit_pass": true,
+    "n_max_measured": 1,
+    "saturation": null
+  },
+  "audit": {
+    "pass": true,
+    "publishable_ok": true,
+    "violations": [],
+    "warnings": [],
+    "platform": "linux",
+    "n_runs": 5,
+    "per_run": [
+      {
+        "workers": 1,
+        "seed": 0,
+        "audit": {
+          "pass": true,
+          "publishable_ok": true,
+          "violations": [],
+          "warnings": [],
+          "platform": "linux",
+          "windows_tick_ms": null,
+          "min_quotable_session_cpu_ms": 50.0,
+          "n_seeds": 1,
+          "attribution_summary": {
+            "orch_measured_pct_of_host": 34.26167272449918,
+            "orch_reconcile_pct_of_host": 0.0,
+            "orch_reconcile_pct_of_orch": 0.0
+          }
+        },
+        "validity": "debug_only"
+      },
+      {
+        "workers": 1,
+        "seed": 1,
+        "audit": {
+          "pass": true,
+          "publishable_ok": true,
+          "violations": [],
+          "warnings": [],
+          "platform": "linux",
+          "windows_tick_ms": null,
+          "min_quotable_session_cpu_ms": 50.0,
+          "n_seeds": 1,
+          "attribution_summary": {
+            "orch_measured_pct_of_host": 40.52056909752876,
+            "orch_reconcile_pct_of_host": 0.0,
+            "orch_reconcile_pct_of_orch": 0.0
+          }
+        },
+        "validity": "debug_only"
+      },
+      {
+        "workers": 1,
+        "seed": 2,
+        "audit": {
+          "pass": true,
+          "publishable_ok": true,
+          "violations": [],
+          "warnings": [],
+          "platform": "linux",
+          "windows_tick_ms": null,
+          "min_quotable_session_cpu_ms": 50.0,
+          "n_seeds": 1,
+          "attribution_summary": {
+            "orch_measured_pct_of_host": 4.857794631989104,
+            "orch_reconcile_pct_of_host": 0.0,
+            "orch_reconcile_pct_of_orch": 0.0
+          }
+        },
+        "validity": "debug_only"
+      },
+      {
+        "workers": 1,
+        "seed": 3,
+        "audit": {
+          "pass": true,
+          "publishable_ok": true,
+          "violations": [],
+          "warnings": [],
+          "platform": "linux",
+          "windows_tick_ms": null,
+          "min_quotable_session_cpu_ms": 50.0,
+          "n_seeds": 1,
+          "attribution_summary": {
+            "orch_measured_pct_of_host": 53.25716012701288,
+            "orch_reconcile_pct_of_host": 0.0,
+            "orch_reconcile_pct_of_orch": 0.0
+          }
+        },
+        "validity": "debug_only"
+      },
+      {
+        "workers": 1,
+        "seed": 4,
+        "audit": {
+          "pass": true,
+          "publishable_ok": true,
+          "violations": [],
+          "warnings": [],
+          "platform": "linux",
+          "windows_tick_ms": null,
+          "min_quotable_session_cpu_ms": 50.0,
+          "n_seeds": 1,
+          "attribution_summary": {
+            "orch_measured_pct_of_host": 55.60605744125326,
+            "orch_reconcile_pct_of_host": 0.0,
+            "orch_reconcile_pct_of_orch": 0.0
+          }
+        },
+        "validity": "debug_only"
+      }
+    ]
+  }
+}

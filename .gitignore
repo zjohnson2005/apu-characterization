@@ -1,0 +1,58 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtualenvs
+.venv/
+.venv*/
+venv/
+.env/
+.env_*/
+
+# Env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+secrets/
+credentials.json
+
+# Test / type / lint caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.cache/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Runtime / profiling scratch
+*.pid
+*.speedscope.json
+out/_tmp_*.py
+out/_pyspy_*.sh
+out/_run_*.sh
+out/*.checkpoint.json
+out/**/__pycache__/
+
+# Logs (keep curated md/json artifacts)
+*.log
+
+# Large generated fixture (regenerate via fixtures/generate_fixtures.py)
+apu_characterization/fixtures/vectors.npy
+

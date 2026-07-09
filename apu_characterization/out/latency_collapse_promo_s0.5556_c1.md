@@ -1,0 +1,41 @@
+> **DEBUG ONLY — NOT VALID EXPERIMENTAL DATA.** This artifact used a mock, scripted, or synthetic decision path (no live OpenAI agent). Use only to verify instrumentation and invariants. Do not cite in papers, slides, or findings. See VERIFIABLE_DATA.md.
+
+# Concurrency sweep (c-ladder, remote search)
+
+- audit pass: **YES**
+- publishable_ok: **YES**
+- platform: `linux`
+
+## Configuration
+
+- Backend: `scripted`
+- Profile: `mixed` (payload: `locality_ablation`)
+- Search locality: `remote`
+- Levels (c = concurrent sessions = workers): `[1]`
+- Levels completed: `[1]`
+- Seeds per level: `[0, 1, 2, 3, 4]`
+- Task sampling: with replacement from the 14-task main pool (mixed suite minus AH-01, MX-01), rng random.Random(f'sweep-{c}-{s}')
+- instr_version: 3
+
+**Anchor note:** level 1 is ingested from the v3.1 replication (10 sessions, workers=1, sequential; n=5 seeds), not rerun. Marked `source: v3.1 replication (ingested anchor)`.
+
+## Results by level (median [IQR] over seeds)
+
+| c | n | host CPU ms/session | throughput (sess/min) | util % | TOOL % | ORCH % | harness strict % | harness broad % | p99 turn ms | source |
+|--:|--:|--------------------:|----------------------:|-------:|-------:|-------:|-----------------:|----------------:|------------:|--------|
+| 1 | 5 | 71.5 [16.0-151.2] | 6.34 [3.60-24.82] | 4.0 [1.9-4.4] | 14.6 [4.6-16.0] | 40.7 [38.1-62.4] | 67.3 [50.0-67.8] | 85.4 [78.8-95.4] | 4.4 [4.4-6.0] | sweep run |
+
+Denominators: c=1 host CPU ms/session = batch host / 10 (sequential sessions); c>1 = batch process_time delta / c (not sum of overlapping session clocks). Pooled % = category CPU / batch host CPU. util % = 1 s psutil samples over the batch window.
+
+## Saturation and capacity (B3)
+
+- **saturation:** not reached within the ladder
+- N_max (measured): **1**
+- k_strict = 3.061 -> N_max counterfactual 3.1
+- k_broad = 6.854 -> N_max counterfactual 6.9
+- formula: k = 1 / (1 - f), f = pooled harness fraction of host CPU at N_max; N_max_counterfactual = N_max_measured * k (applied to CPU-bound headroom)
+
+
+Full data: `latency_collapse_promo_s0.5556_c1.json`
+Report: `concurrency_sweep_report.md` (tools/sweep_report.py)
+Reproduce: `python -m apu_characterization.experiments.concurrency_sweep --backend scripted --profile mixed --seeds 0,1,2,3,4 --levels 1 --search-locality remote --llm-scale 0.5556 --stem latency_collapse_promo_s0.5556_c1 --no-anchor --instr-mode throttle --allow-dirty`

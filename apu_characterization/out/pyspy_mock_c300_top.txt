@@ -1,0 +1,97 @@
+Script started on 2026-07-08 21:34:21-04:00 [COMMAND="timeout 12 /home/zjohn/.cache/uv/archive-v0/tlLUO14kUoaLmLjS/py_spy-0.4.2.data/scripts/py-spy top -p 431 --delay 1 -r 50" <not executed on terminal>]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[H[2KCollecting samples from '[32mpython -m apu_characterization.experiments.concurrency_sweep --backend scripted --levels 50,100,150,200,300,400,500 --seeds 0,1,2 --llm-scale 0.01 --search-locality remote --stem concurrency_sweep_mock --no-anchor --saturate-on-cpu-only --allow-dirty --resume[0m' (python v3.14.4)
+[2KTotal Samples [1m10[0m
+[2KGIL: [1m0.00[0m%, Active: [1m0.00[0m%, Threads: [1m405[0m
+[2K
+[2K[7m  %Own [0m[7m  %Total[0m[1m[7m  OwnTime[0m[7m  TotalTime[0m[7m  Function (filename)                        [0m
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2KPress [1m[7mControl-C[0m to quit, or [1m[7m?[0m for help.
+[H[2K[31m3.26s behind in sampling, results may be inaccurate. Try reducing the sampling rate.[0m
+[2KCollecting samples from '[32mpython -m apu_characterization.experiments.concurrency_sweep --backend scripted --levels 50,100,150,200,300,400,500 --seeds 0,1,2 --llm-scale 0.01 --search-locality remote --stem concurrency_sweep_mock --no-anchor --saturate-on-cpu-only --allow-dirty --resume[0m' (python v3.14.4)
+[2KTotal Samples [1m60[0m
+[2KGIL: [1m0.00[0m%, Active: [1m0.00[0m%, Threads: [1m405[0m
+[2K
+[2K[7m  %Own [0m[7m  %Total[0m[1m[7m  OwnTime[0m[7m  TotalTime[0m[7m  Function (filename)                        [0m
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2K
+[2KPress [1m[7mControl-C[0m to quit, or [1m[7m?[0m for help.
+[H[2K[31m5.74s behind in sampling, results may be inaccurate. Try reducing the sampling rate.[0m
+[2KCollecting samples from '[32mpython -m apu_characterization.experiments.concurrency_sweep --backend scripted --levels 50,100,150,200,300,400,500 --seeds 0,1,2 --llm-scale 0.01 --search-locality remote --stem concurrency_sweep_mock --no-anchor --saturate-on-cpu-only --allow-dirty --resume[0m' (python v3.14.4)
+[2KTotal Samples [1m100[0m
+[2KGIL: [1m0.00[0m%, Active: [1m535.00[0m%, Threads: [1m405[0m
+[2K
+[2K[7m  %Own [0m[7m  %Total[0m[1m[7m  OwnTime[0m[7m  TotalTime[0m[7m  Function (filename)                        [0m
+[2K357.50% 357.50%    2.86s     2.86s   register (apu_characterization/thread_ident
+[2K135.00% 137.50%    1.08s     1.10s   sample_and_book (apu_characterization/threa
+[2K 42.50%  42.50%   0.340s    0.340s   totals_for (apu_characterization/instr.py)
+[2K  0.00% 177.50%   0.000s     1.42s   run (concurrent/futures/thread.py)
+[2K  0.00% 177.50%   0.000s     1.42s   run (threading.py)
+[2K  0.00%  40.00%   0.000s    0.320s   timed (apu_characterization/instr.py)
+[2K  0.00%   7.50%   0.000s    0.060s   finalize_session_threads (apu_characterizat
+[2K  0.00% 535.00%   0.000s     4.28s   _bootstrap (threading.py)
+[2K  0.00%  62.50%   0.000s    0.500s   run_real_session (apu_characterization/expe
+[2K  0.00% 115.00%   0.000s    0.920s   _execute_tool_sync (prebuilt/tool_node.py)
+[2K  0.00% 137.50%   0.000s     1.10s   sample_session_threads (apu_characterizatio
+[2K  0.00% 535.00%   0.000s     4.28s   _bootstrap_inner (threading.py)
+[2K  0.00% 115.00%   0.000s    0.920s   run (langchain_core/tools/base.py)
+[2K  0.00%  35.00%   0.000s    0.280s   tool_search_remote (apu_characterization/to
+[2K  0.00%  35.00%   0.000s    0.280s   run_tool (apu_characterization/tools/impl.p
+[2K
+[2KPress [1m[7mControl-C[0m to quit, or [1m[7m?[0m for help.
+
+Script done on 2026-07-08 21:34:33-04:00 [COMMAND_EXIT_CODE="124"]
